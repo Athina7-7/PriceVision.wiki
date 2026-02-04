@@ -1,77 +1,75 @@
-<h1>Bienvenido a PriceVision</h1>
-
 <p>
-  Bienvenido a la wiki de <strong>PriceVision</strong>. Este espacio centraliza la documentación del proyecto,
-  decisiones clave y referencias técnicas, permitiendo que cualquier persona que se una al proyecto
-  entienda rápidamente qué estamos construyendo, por qué es importante y cómo puede contribuir.
+  Welcome to the <strong>PriceVision</strong> wiki. This space centralizes project documentation,
+  key decisions, and technical references, allowing anyone who joins the project
+  to quickly understand what we are building, why it matters, and how they can contribute.
 </p>
 
 <hr />
 
-<h2>📊 ¿Qué es PriceVision?</h2>
+<h2>📊 What is PriceVision?</h2>
 
 <p>
-  <strong>PriceVision</strong> es un módulo externo diseñado para apoyar la toma de decisiones en un
-  <strong>CRM inmobiliario</strong>. Aunque no está integrado directamente al CRM, funciona como una
-  herramienta complementaria que aporta análisis predictivo y proyecciones clave del proyecto.
+  <strong>PriceVision</strong> is an external module designed to support decision-making in a
+  <strong>real estate CRM</strong>. Although it is not directly integrated into the CRM, it works as a
+  complementary tool that provides predictive analysis and key project projections.
 </p>
 
 <p>
-  El objetivo principal de PriceVision es <strong>estimar de forma anticipada</strong> el valor de un proyecto,
-  los <strong>recursos necesarios</strong>, los <strong>precios esperados</strong> y los
-  <strong>tiempos de ejecución</strong>, ayudando a los equipos a planificar con mayor precisión
-  desde las etapas iniciales.
+  The main goal of PriceVision is to <strong>anticipate estimates</strong> of a project’s value,
+  the <strong>resources required</strong>, the <strong>expected prices</strong>, and the
+  <strong>execution times</strong>, helping teams plan more accurately
+  from the early stages.
 </p>
 
 <p>
-  Para lograrlo, el módulo analiza la información disponible del proyecto y aplica modelos predictivos
-  que permiten:
+  To achieve this, the module analyzes the available project information and applies predictive models
+  that allow:
 </p>
 
 <ul>
-  <li>Proyectar costos y tiempos de manera realista</li>
-  <li>Anticipar el desempeño del proyecto a lo largo del tiempo</li>
-  <li>Evaluar si el avance y el gasto están alineados con lo planificado</li>
+  <li>Realistic projection of costs and timelines</li>
+  <li>Anticipation of project performance over time</li>
+  <li>Evaluation of whether progress and spending are aligned with the plan</li>
 </ul>
 
 <p>
-  Además, PriceVision incorpora métricas de <strong>Valor Ganado (Earned Value Management – EVM)</strong>,
-  una metodología ampliamente utilizada en gestión de proyectos que compara lo planificado con lo ejecutado,
-  permitiendo detectar desvíos de forma temprana y mejorar la gestión de riesgos.
+  In addition, PriceVision incorporates <strong>Earned Value Management (EVM)</strong> metrics,
+  a widely used project management methodology that compares planned work with actual execution,
+  enabling early detection of deviations and improving risk management.
 </p>
 
 <p>
-  En resumen, <strong>PriceVision transforma datos del proyecto en información clara y accionable</strong>,
-  ofreciendo una visión anticipada y confiable del desempeño financiero y operativo
-  de los desarrollos inmobiliarios.
+  In summary, <strong>PriceVision transforms project data into clear and actionable information</strong>,
+  offering a reliable, forward-looking view of the financial and operational performance
+  of real estate developments.
 </p>
 
 <hr />
 
-<h2>🎯 Alcance del Proyecto</h2>
+<h2>🎯 Project Scope</h2>
 
-<p><strong>Dentro del alcance</strong></p>
+<p><strong>In scope</strong></p>
 <ul>
-  <li>Estimación del valor, costos y tiempos del proyecto</li>
-  <li>Proyección de recursos y precios esperados</li>
-  <li>Métricas basadas en Valor Ganado para seguimiento de desempeño</li>
-  <li>Soporte a la toma de decisiones mediante reportes, dashboards y/o APIs</li>
+  <li>Estimation of project value, costs, and timelines</li>
+  <li>Projection of resources and expected prices</li>
+  <li>Earned Value-based metrics for performance tracking</li>
+  <li>Decision-making support through reports, dashboards, and/or APIs</li>
 </ul>
 
-<p><strong>Fuera del alcance (por ahora)</strong></p>
+<p><strong>Out of scope (for now)</strong></p>
 <ul>
-  <li>Reemplazar o reconstruir el CRM</li>
-  <li>Gestionar procesos comerciales (ventas, leads, contratos)</li>
-  <li>Integración directa con el CRM (el módulo funciona de forma externa)</li>
+  <li>Replacing or rebuilding the CRM</li>
+  <li>Managing commercial processes (sales, leads, contracts)</li>
+  <li>Direct integration with the CRM (the module works externally)</li>
 </ul>
 
 <hr />
 
-<h2>🧭 Navegación de la Wiki</h2>
+<h2>🧭 Wiki Navigation</h2>
 
 <p>
-  Utiliza las siguientes secciones para explorar el proyecto desde una visión general
-  hasta los detalles técnicos:
+  Use the following sections to explore the project from a general overview
+  down to technical details:
 </p>
 
 <ul>
@@ -80,7 +78,7 @@
 
 <hr />
 
-<h2>👥 Miembros</h2>
+<h2>👥 Members</h2>
 <ul>
   <li><strong>Athina Cappelletti</strong></li>
   <li><strong>Anyela Jimenez Suarez</strong></li>
