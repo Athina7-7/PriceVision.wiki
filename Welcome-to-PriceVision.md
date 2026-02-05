@@ -1,7 +1,7 @@
 <p>
   Welcome to the <strong>PriceVision</strong> wiki. This space centralizes project documentation,
   key decisions, and technical references, allowing anyone who joins the project
-  to quickly understand what we are building, why it matters, and how they can contribute.
+  to quickly understand what we are building, why it matters.
 </p>
 
 <hr />
