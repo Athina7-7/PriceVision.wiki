@@ -46,7 +46,7 @@
     </tr>
     <tr>
       <td>Anyela Jiménez Suárez</td>
-      <td></td>
+      <td>acjimenezs@eafit.edu.co</td>
       <td></td>
     </tr>
     <tr>
