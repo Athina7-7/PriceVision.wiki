@@ -55,7 +55,7 @@
     </tr>
     <tr>
       <td>Paulina Velazquez</td>
-      <td></td>
+      <td>pvelasquel@eafit.edu.co</td>
       <td></td>
     </tr>
   </tbody>
