@@ -40,7 +40,7 @@
     </tr>
     <tr>
       <td>Gabriel Atehortua Spoor</td>
-      <td></td>
+      <td>gatehortus@eafit.edu.co</td>
       <td></td>
     </tr>
     <tr>
@@ -50,7 +50,7 @@
     </tr>
     <tr>
       <td>Jeronimo Restrepo Giraldo</td>
-      <td></td>
+      <td>jrestrepg1@eafit.edu.co</td>
       <td></td>
     </tr>
     <tr>
