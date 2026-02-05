@@ -126,3 +126,16 @@ https://es.venngage.com/blog/diagrama-de-contexto/
 <h2>Description of the interaction process</h2>
 Agregar diagrama de flujo 
 https://www.lucidchart.com/pages/es/que-es-un-diagrama-de-flujo
+
+
+
+
+
+<h2>Scope of the MVP</h2>
+<p> The MVP of PriceVision is designed to provide a practical and easy-to-use solution for estimating resources and expected prices in real estate projects during the planning phase. The goal of this first version is not to cover every possible scenario, but to reduce uncertainty and support better decision-making using available data.
+
+In the MVP, users will be able to enter basic information about a real estate project through simple forms, such as the project area, location, type of project, estimated duration, and base costs. Based on this information and on historical data stored in the system, PriceVision will generate predictive estimates related to resource requirements and expected prices.
+
+The results will be presented through dashboards and reports that include visual elements such as charts, allowing users to easily interpret and share the information when analyzing budgets or planning strategies.
+
+At this stage, PriceVision will operate as an independent module and will not be directly integrated with the SICO 360 CRM. This integration, as well as more advanced financial simulations and real-time market data, are considered future improvements beyond the scope of the MVP. The MVP focuses on delivering core predictive functionality in a reliable and understandable way, while keeping the system simple and maintainable. </p>
