@@ -118,9 +118,11 @@
 </table>
 
 Agregar diagrama de contexto
+https://es.venngage.com/blog/diagrama-de-contexto/
 
 
 ***
 
 <h2>Description of the interaction process</h2>
 Agregar diagrama de flujo 
+https://www.lucidchart.com/pages/es/que-es-un-diagrama-de-flujo
