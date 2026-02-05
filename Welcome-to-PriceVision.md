@@ -30,7 +30,7 @@
 </p>
 
 <ul>
-  <li><strong>Sprint 0</strong> [Spring 0](https://github.com/Athina7-7/PriceVision/wiki/Sprint-0)</li>
+  <li><a href="https://github.com/Athina7-7/PriceVision/wiki/Sprint-0"><strong>Sprint 0</strong></a></li>
 </ul>
 
 <hr />
