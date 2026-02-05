@@ -15,10 +15,9 @@
 </p>
 
 <p>
-  The main goal of PriceVision is to <strong>anticipate estimates</strong> of a project’s value,
-  the <strong>resources required</strong>, the <strong>expected prices</strong>, and the
-  <strong>execution times</strong>, helping teams plan more accurately
-  from the early stages.
+  The main goal of PriceVision is to <strong>anticipate estimates</strong> of the
+  <strong>resources required</strong> and the <strong>expected prices</strong> of a project,
+  helping teams plan more accurately from the early stages.
 </p>
 
 <hr />
