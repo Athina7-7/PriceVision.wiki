@@ -1,3 +1,4 @@
+# Project Overview
 <h2>Description of the problem and its software solution</h2>
 
 <p>
@@ -129,7 +130,7 @@ https://www.lucidchart.com/pages/es/que-es-un-diagrama-de-flujo
 
 
 
-
+# Architectural Design
 
 <h2>Scope of the MVP</h2>
 <p> The MVP of PriceVision is designed to provide a practical and easy-to-use solution for estimating resources and expected prices in real estate projects during the planning phase. The goal of this first version is not to cover every possible scenario, but to reduce uncertainty and support better decision-making using available data.
