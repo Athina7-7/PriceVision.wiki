@@ -320,4 +320,34 @@ In the MVP, users will be able to enter basic information about a real estate pr
 
 The results will be presented through dashboards and reports that include visual elements such as charts, allowing users to easily interpret and share the information when analyzing budgets or planning strategies.
 
-At this stage, PriceVision will operate as an independent module and will not be directly integrated with the SICO 360 CRM. This integration, as well as more advanced financial simulations and real-time market data, are considered future improvements beyond the scope of the MVP. The MVP focuses on delivering core predictive functionality in a reliable and understandable way, while keeping the system simple and maintainable. </p>
+At this stage, PriceVision will operate as an independent module and will not be directly integrated with the SICO 360 CRM. This integration, as well as more advanced financial simulations and real-time market data, are considered future improvements beyond the scope of the MVP. The MVP focuses on delivering core predictive functionality in a reliable and understandable way, while keeping the system simple and maintainable. 
+
+## System Dimensions
+### Performance
+
+- The system shall provide adequate performance to support real-time interaction and analytical processing for decision-making in real estate project management.
+
+- The system shall respond to standard user interactions, including data entry, query execution, and dashboard navigation, within acceptable response times suitable for an enterprise web application.
+- The system shall process predictive models and Earned Value Management (EVM) calculations efficiently, ensuring that analytical results and visualizations are generated without perceptible delays to the user.
+- The system shall support the generation and rendering of interactive dashboards based on historical and projected data while maintaining consistent performance under normal and peak operating conditions.
+
+## Capacity and Load
+
+- The system shall support concurrent access by multiple users, including project managers, analysts, and decision-makers, without degradation of core functionalities.
+- The system shall be capable of storing and processing large volumes of historical project data, including costs, schedules, resource usage, and EVM metrics, accumulated over multiple projects and time periods.
+- The system shall manage increasing data loads resulting from continuous data ingestion and analysis while preserving data integrity and acceptable query performance.
+
+## Scalability
+
+- The system shall be designed to scale horizontally and vertically to accommodate growth in the number of projects, users, and stored historical data.
+- The system architecture shall allow the expansion of predictive models, analytical features, and dashboards without requiring significant redesign or disruption of existing services.
+- The system shall support scalability at the application and data layers, ensuring that future increases in computational demand do not adversely affect system responsiveness.
+
+## Availability
+
+- The system shall be available during defined operational hours with a high level of uptime appropriate for enterprise decision-support systems.
+- The system shall be designed to tolerate partial failures, such as temporary service or database issues, and shall recover gracefully without loss of critical data.
+- The system shall include mechanisms to ensure continuity of service and minimize downtime during maintenance, updates, or unexpected faults.
+
+
+</p>
