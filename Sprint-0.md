@@ -1,5 +1,5 @@
 # Project Overview
-<h2>Description of the problem and its software solution</h2>
+## <h2>Description of the problem and its software solution</h2>
 
 <p>
   In real estate projects, one of the biggest challenges is estimating with accuracy
@@ -23,7 +23,7 @@
   that make the information easy to understand and share.
 </p>
 
-<h2>People and roles in the project</h2>
+### <h2>People and roles in the project</h2>
 <table>
   <thead>
     <tr>
@@ -115,10 +115,10 @@
 </table>
 
 
-<h2>System Context Diagram</h2>
+### <h2>System Context Diagram</h2>
 <img width="511" height="301" alt="DiagramaContexto drawio" src="https://github.com/user-attachments/assets/fb8ef3ba-c1fe-4a78-a934-362d7ea18588" />
 
-<h2>Interaction Process Description</h2>
+### <h2>Interaction Process Description</h2>
 
 <h3>1. Real Estate Project Managers</h3>
 <p><strong>Initial Action:</strong> Enter project data (area, location, project type, duration, base costs).</p>
@@ -130,7 +130,7 @@
 <p><strong>System Interaction:</strong> PriceVision applies the predictive model together with Earned Value Management (EVM) metrics.</p>
 <p><strong>Result:</strong> They receive financial reports with cost projections, performance analysis, and possible economic deviations.</p>
 
-<h2>Glosario de términos</h2>
+### <h2>Glosario de términos</h2>
 
 <table>
   <thead>
@@ -185,8 +185,8 @@
 
 ***
 
-<h1>Determination of generalities</h1>
-<h2>Functional Requirements</h2>
+## <h1>Determination of generalities</h1>
+### <h2>Functional Requirements</h2>
 
 <h3>1. Technique Used</h3>
 <p>
@@ -229,7 +229,7 @@
   <li><strong>Complementary communication via WhatsApp:</strong> Days after the meeting, to define technologies.</li>
 </ul>
 
-<h3>4. Evidence</h3>
+### <h3>4. Evidence</h3>
 <ul>
   <li>Meeting minutes with a record of the topics discussed.</li>
 <img alt="image" src="https://github.com/user-attachments/assets/d84577da-b006-431d-92e6-0fec093e74d9" style="width:400px; height:auto;" />
@@ -250,7 +250,7 @@
   <li>Use of agreed technologies: <strong>.NET and C#</strong> for the backend, <strong>Angular 17</strong> for the frontend.</li>
 </ul>
 
-<h2>Competitive Analysis</h2>
+## <h2>Competitive Analysis</h2>
 
 <table>
   <thead>
@@ -311,7 +311,7 @@
 ***
 
 
-# Architectural Design
+## Architectural Design
 
 <h2>Scope of the MVP</h2>
 <p> The MVP of PriceVision is designed to provide a practical and easy-to-use solution for estimating resources and expected prices in real estate projects during the planning phase. The goal of this first version is not to cover every possible scenario, but to reduce uncertainty and support better decision-making using available data.
