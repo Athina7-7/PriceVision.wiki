@@ -118,12 +118,17 @@
 <h2>System Context Diagram</h2>
 <img width="511" height="301" alt="DiagramaContexto drawio" src="https://github.com/user-attachments/assets/fb8ef3ba-c1fe-4a78-a934-362d7ea18588" />
 
+<h2>Interaction Process Description</h2>
 
-***
+<h3>1. Real Estate Project Managers</h3>
+<p><strong>Initial Action:</strong> Enter project data (area, location, project type, duration, base costs).</p>
+<p><strong>System Interaction:</strong> PriceVision processes the information using the predictive model for resources and prices.</p>
+<p><strong>Result:</strong> They obtain dashboards with estimates of materials, workforce, and costs, allowing them to plan and supervise the project.</p>
 
-<h2>Description of the interaction process</h2>
-Agregar diagrama de flujo 
-https://www.lucidchart.com/pages/es/que-es-un-diagrama-de-flujo
+<h3>2. Financial Analysts</h3>
+<p><strong>Initial Action:</strong> Consult cost parameters and historical project data.</p>
+<p><strong>System Interaction:</strong> PriceVision applies the predictive model together with Earned Value Management (EVM) metrics.</p>
+<p><strong>Result:</strong> They receive financial reports with cost projections, performance analysis, and possible economic deviations.</p>
 
 
 ***
