@@ -130,6 +130,58 @@
 <p><strong>System Interaction:</strong> PriceVision applies the predictive model together with Earned Value Management (EVM) metrics.</p>
 <p><strong>Result:</strong> They receive financial reports with cost projections, performance analysis, and possible economic deviations.</p>
 
+<h2>Glosario de términos</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Término</th>
+      <th>Definición</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CRM (Customer Relationship Management)</td>
+      <td>Software utilizado para gestionar las relaciones con clientes y proyectos, centralizando información y procesos comerciales.</td>
+    </tr>
+    <tr>
+      <td>SICO 360</td>
+      <td>Plataforma CRM especializada en el sector de construcción e inmobiliario, utilizada como sistema externo que puede integrarse con PriceVision.</td>
+    </tr>
+    <tr>
+      <td>PriceVision</td>
+      <td>Módulo predictivo desarrollado para estimar recursos y precios en proyectos inmobiliarios, complementando la gestión de proyectos.</td>
+    </tr>
+    <tr>
+      <td>Earned Value Management (EVM)</td>
+      <td>Metodología de gestión de proyectos que combina alcance, tiempo y costos para evaluar el desempeño y detectar desviaciones.</td>
+    </tr>
+    <tr>
+      <td>MVP (Minimum Viable Product)</td>
+      <td>Versión inicial de un producto con las funcionalidades esenciales para validar su utilidad y obtener retroalimentación temprana.</td>
+    </tr>
+    <tr>
+      <td>.NET</td>
+      <td>Framework de desarrollo de software creado por Microsoft, utilizado para construir aplicaciones de backend.</td>
+    </tr>
+    <tr>
+      <td>C#</td>
+      <td>Lenguaje de programación orientado a objetos, parte del ecosistema .NET, usado para el desarrollo del backend.</td>
+    </tr>
+    <tr>
+      <td>Angular 17</td>
+      <td>Framework de desarrollo frontend basado en JavaScript/TypeScript, utilizado para crear interfaces web dinámicas.</td>
+    </tr>
+    <tr>
+      <td>Dashboard</td>
+      <td>Panel visual que muestra métricas, gráficos y reportes para facilitar la interpretación de resultados y apoyar la toma de decisiones.</td>
+    </tr>
+    <tr>
+      <td>Predictive Model</td>
+      <td>Modelo matemático o estadístico que utiliza datos históricos para estimar resultados futuros, como recursos necesarios o precios esperados.</td>
+    </tr>
+  </tbody>
+</table>
 
 ***
 
