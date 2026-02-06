@@ -390,6 +390,7 @@ The system shall implement authentication and authorization mechanisms to restri
 ## Domain Model
 
 <img width="1082" height="608" alt="entidad_relacion_pricevision_Physical_Export-2026-02-06_14-34" src="https://github.com/user-attachments/assets/3e6ca1fc-9575-46ed-a9ee-70c53c2b748c" />
+
 ## Domain Model Justification
 
 The proposed Entity–Relationship model represents the core business domain of **PriceVision**, a predictive software module for real estate project management that supports cost estimation, resource planning, and Earned Value Management (EVM).
