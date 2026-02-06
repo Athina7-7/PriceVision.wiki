@@ -114,8 +114,9 @@
   </tbody>
 </table>
 
-Agregar diagrama de contexto
-https://es.venngage.com/blog/diagrama-de-contexto/
+
+<h2>System Context Diagram</h2>
+<img width="511" height="301" alt="DiagramaContexto drawio" src="https://github.com/user-attachments/assets/fb8ef3ba-c1fe-4a78-a934-362d7ea18588" />
 
 
 ***
