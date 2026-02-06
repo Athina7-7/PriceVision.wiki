@@ -349,5 +349,43 @@ At this stage, PriceVision will operate as an independent module and will not be
 - The system shall be designed to tolerate partial failures, such as temporary service or database issues, and shall recover gracefully without loss of critical data.
 - The system shall include mechanisms to ensure continuity of service and minimize downtime during maintenance, updates, or unexpected faults.
 
+## Non-Functional Requirements
+### Security
+
+- The system shall ensure the confidentiality, integrity, and availability of project, financial, and analytical data.
+The system shall implement authentication and authorization mechanisms to restrict access based on user roles and responsibilities.
+- The system shall protect data transmitted between the frontend and backend through secure communication protocols.
+- The system shall prevent unauthorized access, data manipulation, and exposure of sensitive information related to projects and cost estimations.
+
+### Usability
+
+- The system shall provide an intuitive and consistent user interface suitable for professional users in the real estate domain.
+- The system shall present analytical results, predictive outputs, and EVM metrics through clear and well-structured dashboards.
+- The system shall minimize the learning curve by using familiar interaction patterns, descriptive labels, and contextual feedback.
+
+### Accessibility
+
+- The system shall be accessible through modern web browsers without requiring specialized client software.
+- The system shall support accessibility best practices to ensure that users with different abilities can interact with dashboards, forms, and reports.
+- The system shall provide readable visual elements, sufficient contrast, and logical navigation structures.
+
+### Compatibility
+
+- The system shall be compatible with modern web browsers commonly used in enterprise environments.
+- The system shall ensure compatibility between the Angular-based frontend and the .NET backend through standardized RESTful APIs.
+- The system shall maintain compatibility with relational database management systems such as SQL Server for data storage and retrieval.
+
+### Maintainability
+
+- The system shall be developed following a layered architecture that separates presentation, application services, domain logic, and data access.
+- The system shall allow maintainers to update predictive models, business rules, and EVM calculations with minimal impact on other components.
+- The system shall be structured to facilitate debugging, testing, and future enhancements.
+
+### Interoperability
+
+- The system shall expose well-defined REST APIs to enable future integration with external systems, including the CRM SICO 360.
+- The system shall support data exchange using standardized formats to ensure seamless interoperability with third-party platforms.
+- The system shall be designed to incorporate additional integrations without compromising existing functionalities or system performance.
+
 
 </p>
