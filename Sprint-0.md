@@ -23,7 +23,6 @@
   that make the information easy to understand and share.
 </p>
 
-***
 <h2>People and roles in the project</h2>
 <table>
   <thead>
@@ -61,9 +60,6 @@
     </tr>
   </tbody>
 </table>
-
-
-***
 
 <h2>Target audience and context</h2>
 <h3>Target audience</h3>
@@ -128,6 +124,133 @@ https://es.venngage.com/blog/diagrama-de-contexto/
 Agregar diagrama de flujo 
 https://www.lucidchart.com/pages/es/que-es-un-diagrama-de-flujo
 
+
+***
+
+<h1>Determination of generalities</h1>
+<h2>Functional Requirements</h2>
+
+<h3>1. Technique Used</h3>
+<p>
+  A virtual meeting was held with the development leader of <strong>SICO Software 360</strong>.
+</p>
+<p>
+  Later, communication continued via <strong>WhatsApp</strong> to complement the information about the technologies to be used.
+  These techniques allowed us to obtain direct information about the company’s expectations, project conditions, and technological guidelines.
+</p>
+
+<h3>2. Participants</h3>
+<table>
+  <thead>
+    <tr>
+      <th>Organization</th>
+      <th>Participants</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SICO Software 360</td>
+      <td>Juan David Hoyos (Development Leader)</td>
+    </tr>
+    <tr>
+      <td>Universidad EAFIT (Development Team)</td>
+      <td>
+        Athina Cappelletti <br />
+        Anyela Jiménez <br />
+        Gabriel Atehortua <br />
+        Jerónimo Restrepo <br />
+        Paulina Velázquez
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>3. Date of Execution</h3>
+<ul>
+  <li><strong>Initial meeting:</strong> January 30, 2026 (first week of the project).</li>
+  <li><strong>Complementary communication via WhatsApp:</strong> Days after the meeting, to define technologies.</li>
+</ul>
+
+<h3>4. Evidence</h3>
+<ul>
+  <li>Meeting minutes with a record of the topics discussed.</li>
+<img alt="image" src="https://github.com/user-attachments/assets/d84577da-b006-431d-92e6-0fec093e74d9" style="width:400px; height:auto;" />
+
+  <li>WhatsApp conversations where the technologies to be used (.NET, C#, Angular 17) were shared and validated.</li>
+<img/>
+
+</ul>
+
+<h3>5. Main Functional Requirements Identified</h3>
+<ul>
+  <li>Development of an external module (independent from the CRM for now) for real estate projects.</li>
+  <li>Predictive model for resources: estimation of materials, workforce, and other necessary inputs.</li>
+  <li>Predictive model for prices: calculation of costs and economic projections of the project.</li>
+  <li>Incorporation of <strong>Earned Value Management (EVM)</strong> metrics, as requested by SICO, to evaluate performance and detect deviations.</li>
+  <li>Project data entry through forms (area, location, project type, duration, base costs).</li>
+  <li>Visualization of results in dashboards and reports with charts and tables.</li>
+  <li>Use of agreed technologies: <strong>.NET and C#</strong> for the backend, <strong>Angular 17</strong> for the frontend.</li>
+</ul>
+
+<h2>Competitive Analysis</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Application</th>
+      <th>Company</th>
+      <th>Cost</th>
+      <th>Differentiator vs. PriceVision</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HouseCanary</td>
+      <td>HouseCanary Inc. (U.S.)</td>
+      <td>
+        Annual plans per user: <br />
+        Basic $190/year (2 reports/month) <br />
+        Pro $790/year (15 reports/month) <br />
+        Teams $1,990/year (10 users, 40 reports/month) <br />
+        $15 per individual report and enterprise options available
+      </td>
+      <td>
+        Focuses on property valuations and market forecasts.  
+        PriceVision differs by predicting resources and costs at the project level, integrating Earned Value Management (EVM).
+      </td>
+    </tr>
+    <tr>
+      <td>Autodesk Build (Insight)</td>
+      <td>Autodesk Inc.</td>
+      <td>
+        Approx. $1,680/year per user (~$140/month).  
+        Pricing based on number of users.
+      </td>
+      <td>
+        Provides real-time project management insights on costs and schedules.  
+        PriceVision stands out by offering predictive models specifically for resources and prices.
+      </td>
+    </tr>
+    <tr>
+      <td>Smartsheet for Construction</td>
+      <td>Smartsheet Inc.</td>
+      <td>
+        Plans from $9–$19/user/month (Pro/Business).  
+        Enterprise plans customized.  
+        Includes free templates for budgets, cost estimation, and material tracking.
+      </td>
+      <td>
+        Offers workflow automation and visibility but lacks predictive analytics.  
+        PriceVision adds AI-driven predictions of costs and resources, tailored to real estate projects with EVM metrics.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+***
 
 
 # Architectural Design
