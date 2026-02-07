@@ -115,10 +115,10 @@
 </table>
 
 
-### <h2>System Context Diagram</h2>
+### <h3>System Context Diagram</h2>
 <img width="511" height="301" alt="DiagramaContexto drawio" src="https://github.com/user-attachments/assets/fb8ef3ba-c1fe-4a78-a934-362d7ea18588" />
 
-### <h2>Interaction Process Description</h2>
+### <h3>Interaction Process Description</h2>
 
 <h3>1. Real Estate Project Managers</h3>
 <p><strong>Initial Action:</strong> Enter project data (area, location, project type, duration, base costs).</p>
@@ -130,55 +130,55 @@
 <p><strong>System Interaction:</strong> PriceVision applies the predictive model together with Earned Value Management (EVM) metrics.</p>
 <p><strong>Result:</strong> They receive financial reports with cost projections, performance analysis, and possible economic deviations.</p>
 
-### <h2>Glosario de términos</h2>
+ <h2>Glossary of Terms</h2>
 
 <table>
   <thead>
     <tr>
-      <th>Término</th>
-      <th>Definición</th>
+      <th>Term</th>
+      <th>Definition</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>CRM (Customer Relationship Management)</td>
-      <td>Software utilizado para gestionar las relaciones con clientes y proyectos, centralizando información y procesos comerciales.</td>
+      <td>Software used to manage customer and project relationships, centralizing information and business processes.</td>
     </tr>
     <tr>
       <td>SICO 360</td>
-      <td>Plataforma CRM especializada en el sector de construcción e inmobiliario, utilizada como sistema externo que puede integrarse con PriceVision.</td>
+      <td>CRM platform specialized in the construction and real estate sector, used as an external system that can be integrated with PriceVision.</td>
     </tr>
     <tr>
       <td>PriceVision</td>
-      <td>Módulo predictivo desarrollado para estimar recursos y precios en proyectos inmobiliarios, complementando la gestión de proyectos.</td>
+      <td>Predictive module developed to estimate resources and prices in real estate projects, complementing project management.</td>
     </tr>
     <tr>
       <td>Earned Value Management (EVM)</td>
-      <td>Metodología de gestión de proyectos que combina alcance, tiempo y costos para evaluar el desempeño y detectar desviaciones.</td>
+      <td>Project management methodology that integrates scope, time, and cost to evaluate performance and detect deviations.</td>
     </tr>
     <tr>
       <td>MVP (Minimum Viable Product)</td>
-      <td>Versión inicial de un producto con las funcionalidades esenciales para validar su utilidad y obtener retroalimentación temprana.</td>
+      <td>Initial version of a product with essential functionalities to validate its usefulness and obtain early feedback.</td>
     </tr>
     <tr>
       <td>.NET</td>
-      <td>Framework de desarrollo de software creado por Microsoft, utilizado para construir aplicaciones de backend.</td>
+      <td>Software development framework created by Microsoft, used to build backend applications.</td>
     </tr>
     <tr>
       <td>C#</td>
-      <td>Lenguaje de programación orientado a objetos, parte del ecosistema .NET, usado para el desarrollo del backend.</td>
+      <td>Object-oriented programming language, part of the .NET ecosystem, used for backend development.</td>
     </tr>
     <tr>
       <td>Angular 17</td>
-      <td>Framework de desarrollo frontend basado en JavaScript/TypeScript, utilizado para crear interfaces web dinámicas.</td>
+      <td>Frontend development framework based on JavaScript/TypeScript, used to build dynamic web interfaces.</td>
     </tr>
     <tr>
       <td>Dashboard</td>
-      <td>Panel visual que muestra métricas, gráficos y reportes para facilitar la interpretación de resultados y apoyar la toma de decisiones.</td>
+      <td>Visual panel that displays metrics, charts, and reports to facilitate result interpretation and support decision-making.</td>
     </tr>
     <tr>
       <td>Predictive Model</td>
-      <td>Modelo matemático o estadístico que utiliza datos históricos para estimar resultados futuros, como recursos necesarios o precios esperados.</td>
+      <td>Mathematical or statistical model that uses historical data to estimate future outcomes, such as required resources or expected prices.</td>
     </tr>
   </tbody>
 </table>
