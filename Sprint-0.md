@@ -36,7 +36,7 @@
     <tr>
       <td>Athina Cappelletti</td>
       <td>aacappellg@eafit.edu.co</td>
-      <td></td>
+      <td>Scrum Master</td>
     </tr>
     <tr>
       <td>Gabriel Atehortua Spoor</td>
