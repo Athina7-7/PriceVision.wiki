@@ -46,7 +46,7 @@
     <tr>
       <td>Anyela Jiménez Suárez</td>
       <td>acjimenezs@eafit.edu.co</td>
-      <td></td>
+      <td>UX</td>
     </tr>
     <tr>
       <td>Jeronimo Restrepo Giraldo</td>
@@ -56,7 +56,7 @@
     <tr>
       <td>Paulina Velazquez</td>
       <td>pvelasquel@eafit.edu.co</td>
-      <td></td>
+      <td>Frontend developer</td>
     </tr>
   </tbody>
 </table>
