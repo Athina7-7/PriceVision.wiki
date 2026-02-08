@@ -185,8 +185,8 @@
 
 ***
 
-## <h1>Determination of generalities</h1>
-### <h2>Functional Requirements</h2>
+<h1>Determination of generalities</h1>
+<h2>Functional Requirements</h2>
 
 <h3>1. Technique Used</h3>
 <p>
@@ -195,6 +195,13 @@
 <p>
   Later, communication continued via <strong>WhatsApp</strong> to complement the information about the technologies to be used.
   These techniques allowed us to obtain direct information about the company’s expectations, project conditions, and technological guidelines.
+</p>
+<p>
+  Additionally, on <strong>Friday, February 6 at 3:00 PM</strong>, another meeting was held to inform that on <strong>Tuesday</strong> the presentation of <strong>Sprint 0</strong> would take place. 
+  In this meeting, the definitions of the project were presented so that all participants were up to date with the progress.
+</p>
+<p>
+  During this session, recommendations were made regarding platforms for creating mockups, specifically suggesting the use of <strong>IAStudio Google</strong>.
 </p>
 
 <h3>2. Participants</h3>
@@ -227,17 +234,18 @@
 <ul>
   <li><strong>Initial meeting:</strong> January 30, 2026 (first week of the project).</li>
   <li><strong>Complementary communication via WhatsApp:</strong> Days after the meeting, to define technologies.</li>
+  <li><strong>Follow-up meeting:</strong> February 6, 2026 at 3:00 PM, to prepare for Sprint 0 presentation and share project definitions.</li>
 </ul>
 
-### <h3>4. Evidence</h3>
+<h3>4. Evidence</h3>
 <ul>
   <li>Meeting minutes with a record of the topics discussed.</li>
-<img alt="image" src="https://github.com/user-attachments/assets/d84577da-b006-431d-92e6-0fec093e74d9" style="width:400px; height:auto;" />
-
+  <img alt="image" src="https://github.com/user-attachments/assets/d84577da-b006-431d-92e6-0fec093e74d9" style="width:400px; height:auto;" />
+  <img alt="image" src="https://github.com/user-attachments/assets/e8748a1c-1584-4924-8cd0-cd58b22fd943" style="width:400px; height:auto;" />
   <li>WhatsApp conversations where the technologies to be used (.NET, C#, Angular 17) were shared and validated.</li>
-<img/>
-
+  <li>Notes from the February 6 meeting, including project definitions and mockup platform recommendation (IAStudio Google).</li>
 </ul>
+
 
 <h3>5. Main Functional Requirements Identified</h3>
 <ul>
