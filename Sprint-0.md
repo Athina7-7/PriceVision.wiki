@@ -51,7 +51,7 @@
     <tr>
       <td>Jeronimo Restrepo Giraldo</td>
       <td>jrestrepg1@eafit.edu.co</td>
-      <td></td>
+      <td>Tester</td>
     </tr>
     <tr>
       <td>Paulina Velazquez</td>
