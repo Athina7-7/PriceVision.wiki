@@ -422,6 +422,9 @@ The proposed Entity–Relationship model represents the core business domain of 
 
 Overall, the model captures the essential entities and relationships required to support historical analysis, predictive processing, EVM evaluation, and dashboard visualization, while remaining scalable, maintainable, and aligned with the system architecture.
 
-
-
 </p>
+
+
+***
+
+# Interface design
