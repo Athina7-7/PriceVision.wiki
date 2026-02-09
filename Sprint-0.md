@@ -424,6 +424,97 @@ Overall, the model captures the essential entities and relationships required to
 
 </p>
 
+## System Components Description
+The design of PriceVision is supported by a set of conceptual, technical, and technological considerations that guide both the predictive capabilities of the system and its long-term evolution within the real estate domain.
+### 1. Financial Data and Cost Analysis Foundations
+
+PriceVision is based on fundamental principles of financial analysis commonly used in real estate and construction project management. The system relies on historical financial data, including project costs, resource usage, schedules, and budget baselines, as the primary input for both analytical and predictive processes.
+
+These financial datasets enable:
+
+Cost trend analysis across multiple projects.
+
+Identification of cost drivers related to location, project type, and duration.
+
+Support for budget validation during early planning stages.
+
+By grounding predictions in financial data rather than subjective estimates, the system reduces uncertainty and improves the reliability of projected outcomes.
+
+### 2. Predictive Cost Estimation Techniques
+
+The system incorporates predictive cost estimation techniques that analyze historical project data to generate future projections. These techniques may include:
+
+Regression-based models for cost and duration estimation.
+
+Pattern recognition over historical cost distributions.
+
+Scenario-based estimation using comparable projects.
+
+The predictive models are designed to evolve over time as more historical data becomes available, improving accuracy and adaptability without requiring structural changes to the system architecture.
+
+### 3. Innovative Use of Artificial Intelligence
+
+A novel aspect of PriceVision is the incorporation of AI-assisted analysis beyond traditional predictive models. The system is designed to support:
+
+AI-driven prompts that analyze project inputs and suggest potential cost or resource factors that users may not have initially considered.
+
+Identification of hidden variables, such as indirect costs, schedule risks, or resource dependencies.
+
+Context-aware recommendations that complement numerical predictions with qualitative insights.
+
+This approach positions AI not only as a predictive engine, but also as a decision-support assistant that enhances human judgment rather than replacing it.
+
+### 4. Future Integration with SICO 360 CRM
+
+Although PriceVision operates as an external module in the MVP, its architecture considers future integration with SICO 360, an enterprise CRM specialized in construction and real estate.
+
+This future integration would allow:
+
+Automated ingestion of historical project data from the CRM.
+
+Enrichment of predictive models using real operational data.
+
+Seamless workflow integration for project managers already using SICO 360.
+
+The study of this coupling focuses on interoperability and loose coupling, ensuring that future integration does not compromise system stability or performance.
+
+### 5. Earned Value Management (EVM) Theory
+
+PriceVision incorporates the theory of Earned Value Management (EVM) as a core analytical foundation. EVM metrics such as Planned Value (PV), Earned Value (EV), and Actual Cost (AC) are used to:
+
+Evaluate project performance over time.
+
+Detect deviations in cost and schedule.
+
+Provide structured inputs for predictive analysis.
+
+By integrating EVM theory, the system aligns predictive outputs with widely accepted project management standards.
+
+### 6. AI Tools for Prototyping and Mockups
+
+During the design phase, AI-based tools can be used to accelerate the creation of user interface mockups and interaction flows. Free or accessible tools, such as:
+
+Google AI Studio
+
+Conversational AI tools (e.g., ChatGPT)
+
+AI-assisted UI generation platforms
+
+These tools support rapid prototyping, early usability validation, and clearer communication of design ideas before full implementation.
+
+### 7. Technology Stack Considerations
+
+The system is designed using an enterprise-oriented technology stack:
+
+C# and .NET for backend services, ensuring robustness, security, and scalability.
+
+RESTful APIs to enable modularity and future integrations.
+
+Compatibility with modern frontend frameworks and relational databases.
+
+This stack aligns with the system’s non-functional requirements and supports long-term maintainability.
+## System Component Diagram
+<img width="1035" height="334" alt="image" src="https://github.com/user-attachments/assets/97e5c6d0-4472-4bd0-a370-edf887dd652f" />
 
 ***
 
