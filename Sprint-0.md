@@ -317,7 +317,7 @@
 
 ***
 
-#  3. User Story Mapping (Jero - Gabriel )
+#  3. User Story Mapping 
 
 ***
 
