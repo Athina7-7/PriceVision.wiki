@@ -519,3 +519,8 @@ This stack aligns with the system’s non-functional requirements and supports l
 ***
 
 # Interface design
+
+<img width="1200" height="930" alt="image" src="https://github.com/user-attachments/assets/0446f08c-1e7d-4f4d-9271-7b16c113ed4f" />
+
+link: 
+[ai_studio_code (9).html](https://github.com/user-attachments/files/25213384/ai_studio_code.9.html)
