@@ -526,5 +526,6 @@ This stack aligns with the system’s non-functional requirements and supports l
 link: 
 [ai_studio_code (9).html](https://github.com/user-attachments/files/25213384/ai_studio_code.9.html)
 
-#Presentación 
-[Presentación](https://www.canva.com/design/DAHArSY5M5k/Yhbs44kMviSyvz0OaI5BLw/edit?utm_content=DAHArSY5M5k&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)ium=link2&utm_source=sharebutton
+# Presentación 
+
+[Presentación](https://www.canva.com/design/DAHArSY5M5k/Yhbs44kMviSyvz0OaI5BLw/edit?utm_content=DAHArSY5M5k&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
