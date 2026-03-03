@@ -43,6 +43,7 @@ The primary target customers include:
 * CEOs of construction companies
 * Cost analysts
 
+***
 
 These customers face challenges such as:
 * Inaccurate cost estimations
