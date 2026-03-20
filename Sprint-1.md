@@ -52,3 +52,216 @@ These customers face challenges such as:
 * Difficulty visualizing future financial scenarios
 
 PriceVision addresses these needs by providing clear forecasts, understandable visualizations, and strategic reports that support planning and reduce financial risk.
+
+
+# Functional Test Case Design
+<html>
+<body>
+<!--StartFragment--><h2 data-section-id="vuueny" data-start="225" data-end="275"><span role="text"><strong data-start="228" data-end="275">1. User Story 1 – Project Data Registration</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="277" data-end="304"><span role="text"><strong data-start="281" data-end="304">Acceptance Criteria</strong></span></h3>
+<ul data-start="305" data-end="592">
+<li data-section-id="1yvhnja" data-start="305" data-end="410">
+<p data-start="307" data-end="410">Given the user accesses the form, when valid data is entered, then the system must store the project.</p>
+</li>
+<li data-section-id="1y6ro24" data-start="411" data-end="505">
+<p data-start="413" data-end="505">Given a required field is empty, when submitting, then an error message must be displayed.</p>
+</li>
+<li data-section-id="1sgjj57" data-start="506" data-end="592">
+<p data-start="508" data-end="592">Given invalid values (area ≤ 0, duration ≤ 0), then validation errors must appear.</p>
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="594" data-end="612"><span role="text"><strong data-start="598" data-end="612">Test Cases</strong></span></h3>
+<p data-start="614" data-end="651"><strong data-start="614" data-end="649">CP-01 – Successful Registration</strong></p>
+<ul data-start="652" data-end="728">
+<li data-section-id="1udy7ej" data-start="652" data-end="688">
+<p data-start="654" data-end="688">Steps: Enter valid data → Submit</p>
+</li>
+<li data-section-id="1iyn4qm" data-start="689" data-end="728">
+<p data-start="691" data-end="728">Expected: Project saved in database</p>
+</li>
+</ul>
+<p data-start="730" data-end="756"><strong data-start="730" data-end="754">CP-02 – Empty Fields</strong></p>
+<ul data-start="757" data-end="795">
+<li data-section-id="oic6tz" data-start="757" data-end="795">
+<p data-start="759" data-end="795">Expected: Error messages displayed</p>
+</li>
+</ul>
+<p data-start="797" data-end="823"><strong data-start="797" data-end="821">CP-03 – Invalid Area</strong></p>
+<ul data-start="824" data-end="854">
+<li data-section-id="9g19i7" data-start="824" data-end="854">
+<p data-start="826" data-end="854">Expected: Validation error</p>
+</li>
+</ul>
+<hr data-start="856" data-end="859">
+<h2 data-section-id="1rtggoh" data-start="861" data-end="901"><span role="text"><strong data-start="864" data-end="901">2. User Story 2 – Data Validation</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="903" data-end="930"><span role="text"><strong data-start="907" data-end="930">Acceptance Criteria</strong></span></h3>
+<ul data-start="931" data-end="1065">
+<li data-section-id="15j6aw6" data-start="931" data-end="999">
+<p data-start="933" data-end="999">Given abnormal cost values, then the system must show a warning.</p>
+</li>
+<li data-section-id="1098nk4" data-start="1000" data-end="1065">
+<p data-start="1002" data-end="1065">Given inconsistent duration, then a visual alert must appear.</p>
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="1067" data-end="1085"><span role="text"><strong data-start="1071" data-end="1085">Test Cases</strong></span></h3>
+<p data-start="1087" data-end="1118"><strong data-start="1087" data-end="1116">CP-04 – Cost Out of Range</strong></p>
+<ul data-start="1119" data-end="1165">
+<li data-section-id="1ftgpuf" data-start="1119" data-end="1165">
+<p data-start="1121" data-end="1165">Expected: Warning displayed (non-blocking)</p>
+</li>
+</ul>
+<p data-start="1167" data-end="1202"><strong data-start="1167" data-end="1200">CP-05 – Inconsistent Duration</strong></p>
+<ul data-start="1203" data-end="1232">
+<li data-section-id="1pv9ra1" data-start="1203" data-end="1232">
+<p data-start="1205" data-end="1232">Expected: Alert displayed</p>
+</li>
+</ul>
+<hr data-start="1234" data-end="1237">
+<h2 data-section-id="1qqfml1" data-start="1239" data-end="1283"><span role="text"><strong data-start="1242" data-end="1283">3. User Story 3 – Resource Prediction</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="1285" data-end="1312"><span role="text"><strong data-start="1289" data-end="1312">Acceptance Criteria</strong></span></h3>
+<ul data-start="1313" data-end="1452">
+<li data-section-id="15anxxs" data-start="1313" data-end="1400">
+<p data-start="1315" data-end="1400">Given valid inputs, when prediction is executed, then resources must be calculated.</p>
+</li>
+<li data-section-id="9ekqf3" data-start="1401" data-end="1452">
+<p data-start="1403" data-end="1452">The system must respond in less than 5 seconds.</p>
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="1454" data-end="1472"><span role="text"><strong data-start="1458" data-end="1472">Test Cases</strong></span></h3>
+<p data-start="1474" data-end="1508"><strong data-start="1474" data-end="1506">CP-06 – Resource Calculation</strong></p>
+<ul data-start="1509" data-end="1552">
+<li data-section-id="b4eeov" data-start="1509" data-end="1552">
+<p data-start="1511" data-end="1552">Expected: Materials and labor estimated</p>
+</li>
+</ul>
+<p data-start="1554" data-end="1581"><strong data-start="1554" data-end="1579">CP-07 – Response Time</strong></p>
+<ul data-start="1582" data-end="1607">
+<li data-section-id="y307ie" data-start="1582" data-end="1607">
+<p data-start="1584" data-end="1607">Expected: &lt; 5 seconds</p>
+</li>
+</ul>
+<p data-start="1609" data-end="1635"><strong data-start="1609" data-end="1633">CP-08 – Data Storage</strong></p>
+<ul data-start="1636" data-end="1666">
+<li data-section-id="jhq4vw" data-start="1636" data-end="1666">
+<p data-start="1638" data-end="1666">Expected: Prediction saved</p>
+</li>
+</ul>
+<hr data-start="1668" data-end="1671">
+<h2 data-section-id="ok9kid" data-start="1673" data-end="1713"><span role="text"><strong data-start="1676" data-end="1713">4. User Story 5 – Cost Prediction</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="1715" data-end="1742"><span role="text"><strong data-start="1719" data-end="1742">Acceptance Criteria</strong></span></h3>
+<ul data-start="1743" data-end="1861">
+<li data-section-id="kbi6re" data-start="1743" data-end="1816">
+<p data-start="1745" data-end="1816">Given a valid project, then the system must generate cost prediction.</p>
+</li>
+<li data-section-id="1vwtoud" data-start="1817" data-end="1861">
+<p data-start="1819" data-end="1861">Must display range and confidence level.</p>
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="1863" data-end="1881"><span role="text"><strong data-start="1867" data-end="1881">Test Cases</strong></span></h3>
+<p data-start="1883" data-end="1912"><strong data-start="1883" data-end="1910">CP-09 – Cost Prediction</strong></p>
+<ul data-start="1913" data-end="1951">
+<li data-section-id="e8zxq" data-start="1913" data-end="1951">
+<p data-start="1915" data-end="1951">Expected: Estimated cost displayed</p>
+</li>
+</ul>
+<p data-start="1953" data-end="1980"><strong data-start="1953" data-end="1978">CP-10 – Range Display</strong></p>
+<ul data-start="1981" data-end="2019">
+<li data-section-id="pl71yk" data-start="1981" data-end="2019">
+<p data-start="1983" data-end="2019">Expected: Min and max values shown</p>
+</li>
+</ul>
+<hr data-start="2021" data-end="2024">
+<h2 data-section-id="xnyiyp" data-start="2026" data-end="2062"><span role="text"><strong data-start="2029" data-end="2062">5. User Story 7 – EVM Metrics</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="2064" data-end="2091"><span role="text"><strong data-start="2068" data-end="2091">Acceptance Criteria</strong></span></h3>
+<ul data-start="2092" data-end="2214">
+<li data-section-id="ibz0ok" data-start="2092" data-end="2161">
+<p data-start="2094" data-end="2161">Given project data, then PV, EV, AC, CPI, SPI must be calculated.</p>
+</li>
+<li data-section-id="1hxv1hw" data-start="2162" data-end="2214">
+<p data-start="2164" data-end="2214">The system must show performance interpretation.</p>
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="2216" data-end="2234"><span role="text"><strong data-start="2220" data-end="2234">Test Cases</strong></span></h3>
+<p data-start="2236" data-end="2265"><strong data-start="2236" data-end="2263">CP-11 – EVM Calculation</strong></p>
+<ul data-start="2266" data-end="2295">
+<li data-section-id="1kbq7j9" data-start="2266" data-end="2295">
+<p data-start="2268" data-end="2295">Expected: Correct metrics</p>
+</li>
+</ul>
+<p data-start="2297" data-end="2325"><strong data-start="2297" data-end="2323">CP-12 – Interpretation</strong></p>
+<ul data-start="2326" data-end="2381">
+<li data-section-id="s6eo98" data-start="2326" data-end="2381">
+<p data-start="2328" data-end="2381">Expected: “Over budget” or “Under budget” displayed</p>
+</li>
+</ul>
+<p data-start="2383" data-end="2409"><strong data-start="2383" data-end="2407">CP-13 – Data Storage</strong></p>
+<ul data-start="2410" data-end="2437">
+<li data-section-id="fc629j" data-start="2410" data-end="2437">
+<p data-start="2412" data-end="2437">Expected: Records saved</p>
+</li>
+</ul>
+<hr data-start="2439" data-end="2442">
+<h1 data-section-id="1l4jjrl" data-start="2444" data-end="2473"><span role="text"><strong data-start="2446" data-end="2473">Test Execution Evidence</strong></span></h1>
+<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+Test Case | Result | Status
+-- | -- | --
+CP-01 | Project saved | PASS
+CP-02 | Errors shown | PASS
+CP-06 | Resources calculated | PASS
+CP-11 | Metrics correct | PASS
+
+</div></div>
+<hr data-start="2679" data-end="2682">
+<h1 data-section-id="1i21d08" data-start="2684" data-end="2700"><span role="text"><strong data-start="2686" data-end="2700">Bug Report</strong></span></h1>
+<p data-start="2702" data-end="2714"><strong data-start="2702" data-end="2712">BUG-01</strong></p>
+<ul data-start="2715" data-end="2785">
+<li data-section-id="1tt8kfy" data-start="2715" data-end="2741">
+<p data-start="2717" data-end="2741">Related: CP-03 / HU-01</p>
+</li>
+<li data-section-id="1k0q7vf" data-start="2742" data-end="2768">
+<p data-start="2744" data-end="2768">Issue: Allows area = 0</p>
+</li>
+<li data-section-id="12zjedu" data-start="2769" data-end="2785">
+<p data-start="2771" data-end="2785">Status: Open</p>
+</li>
+</ul>
+<p data-start="2787" data-end="2799"><strong data-start="2787" data-end="2797">BUG-02</strong></p>
+<ul data-start="2800" data-end="2889">
+<li data-section-id="oh7bi2" data-start="2800" data-end="2826">
+<p data-start="2802" data-end="2826">Related: CP-04 / HU-02</p>
+</li>
+<li data-section-id="iphqhy" data-start="2827" data-end="2865">
+<p data-start="2829" data-end="2865">Issue: No warning for extreme cost</p>
+</li>
+<li data-section-id="g0skws" data-start="2866" data-end="2889">
+<p data-start="2868" data-end="2889">Status: In Progress</p>
+</li>
+</ul>
+<p data-start="2891" data-end="2903"><strong data-start="2891" data-end="2901">BUG-03</strong></p>
+<ul data-start="2904" data-end="2984">
+<li data-section-id="vb6zg8" data-start="2904" data-end="2930">
+<p data-start="2906" data-end="2930">Related: CP-07 / HU-03</p>
+</li>
+<li data-section-id="wue5f9" data-start="2931" data-end="2967">
+<p data-start="2933" data-end="2967">Issue: Response time &gt; 5 seconds</p>
+</li>
+<li data-section-id="12zjedu" data-start="2968" data-end="2984">
+<p data-start="2970" data-end="2984">Status: Open</p>
+</li>
+</ul>
+<hr data-start="2986" data-end="2989">
+<h1 data-section-id="hqy9ve" data-start="2991" data-end="3025"><span role="text"><strong data-start="2993" data-end="3025">Traceability (HU – CP – Bug)</strong></span></h1>
+<ul data-start="3027" data-end="3107">
+<li data-section-id="6itlso" data-start="3027" data-end="3053">
+<p data-start="3029" data-end="3053">HU-01 → CP-03 → BUG-01</p>
+</li>
+<li data-section-id="9v63tr" data-start="3054" data-end="3080">
+<p data-start="3056" data-end="3080">HU-02 → CP-04 → BUG-02</p>
+</li>
+<li data-section-id="1j25cnw" data-start="3081" data-end="3107">
+<p data-start="3083" data-end="3107">HU-03 → CP-07 → BUG-03</p>
+</li>
+</ul>
+<!--EndFragment-->
+</body>
+</html>
