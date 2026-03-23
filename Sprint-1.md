@@ -714,14 +714,14 @@ Insert query
 <h1 data-section-id="1l4jjrl" data-start="6705" data-end="6734"><span role="text"><strong data-start="6707" data-end="6734">Test Execution Evidence</strong></span></h1>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
 
-| Test Case | Result | Status | Evidence |
-|-----------|--------|--------|----------|
-| CP-01 | Project saved | PASS | DB record + UI message |
-| CP-02 | Errors shown | PASS | Form validation UI |
-| CP-06 | Resources calculated | PASS | JSON response |
-| CP-11 | Metrics correct | PASS | Verified values |
-| CP-15 | Login works | PASS | Session created |
-| CP-17 | Access blocked | PASS | Redirect observed |
+| Test Case | Result | Evidence |
+|-----------|--------|----------|
+| CP-01 | Project saved | DB record + UI message |
+| CP-02 | Errors shown | Form validation UI |
+| CP-06 | Resources calculated | JSON response |
+| CP-11 | Metrics correct | Verified values |
+| CP-15 | Login works | Session created |
+| CP-17 | Access blocked | Redirect observed |
 
 </div></div>
 <hr data-start="7093" data-end="7096">
