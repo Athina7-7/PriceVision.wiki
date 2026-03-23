@@ -53,6 +53,63 @@ These customers face challenges such as:
 
 PriceVision addresses these needs by providing clear forecasts, understandable visualizations, and strategic reports that support planning and reduce financial risk.
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Section 3. Product or Service</h1>
+<h2>3.1 Product Description</h2>
+<p>PriceVision is a web-based predictive software module designed to support decision-making in the planning phase of real estate and construction projects. It enables users to estimate the resources required and the expected costs of a project through data-driven predictive models, reducing uncertainty and improving the accuracy of financial planning.</p>
+<h3>Core Functionalities</h3>
+<p><strong>Project Data Registration</strong>
+Users can input key project variables through structured forms, including project area, geographic location, type of development (residential, commercial, mixed-use), estimated duration, and base costs. This information serves as the foundation for all subsequent predictions and analyses.</p>
+<p><strong>Resource Prediction</strong>
+Based on the project parameters entered by the user and historical data stored in the system, PriceVision generates predictions of the materials, workforce, and other inputs needed for project execution. The predictive models analyze patterns from comparable past projects to estimate resource requirements with greater accuracy than traditional manual methods.</p>
+<p><strong>Cost Prediction</strong>
+The system calculates expected project costs and presents them with estimated ranges and confidence indicators. This allows decision-makers to understand not only the projected cost but also the degree of certainty associated with each estimate, enabling more informed risk assessment during the planning phase.</p>
+<p><strong>Earned Value Management (EVM) Metrics</strong>
+PriceVision incorporates EVM methodology, calculating key performance indicators such as Planned Value (PV), Earned Value (EV), Actual Cost (AC), Cost Performance Index (CPI), and Schedule Performance Index (SPI). These metrics allow users to evaluate project performance over time, detect cost and schedule deviations early, and take corrective actions before problems escalate.</p>
+<p><strong>Dashboards and Visual Reports</strong>
+All predictions and analytical results are presented through interactive dashboards with charts, tables, and visual indicators. This approach makes complex financial and operational data accessible and easy to interpret for project managers, financial analysts, and other stakeholders, facilitating communication and strategic alignment.</p>
+<p><strong>Data Validation</strong>
+The system includes built-in validation mechanisms that verify input data for logical consistency (e.g., area &gt; 0, duration &gt; 0) and flag abnormal or out-of-range values with visual warnings. This ensures the reliability of predictions by preventing corrupted or unrealistic data from entering the analytical pipeline.</p>
+<h3>Technology Stack</h3>
+<p>PriceVision is built using an enterprise-grade technology stack:</p>
+<ul>
+<li><strong>Backend:</strong> .NET with C#, providing robustness, security, and scalability for data processing and predictive model execution.</li>
+<li><strong>Frontend:</strong> Angular 17, delivering a dynamic, responsive web interface with modern interaction patterns.</li>
+<li><strong>Database:</strong> SQL Server for structured storage of historical project data, cost records, resource allocations, and EVM metrics.</li>
+<li><strong>API Architecture:</strong> RESTful APIs that enable modularity, loose coupling between frontend and backend, and future integration with external systems.</li>
+</ul>
+<h3>Current Stage</h3>
+<p>The current version (MVP V1, Sprint 1) includes the core prediction and analysis functionalities using a simulated dataset created for development and testing purposes. This allows validation of the system's logic, user flows, and predictive capabilities. In future iterations, real operational data from the partner company (SICO Software 360) will be integrated to enhance prediction accuracy and model training.</p>
+<hr>
+<h2>3.2 Value Proposition</h2>
+<p>PriceVision delivers a clear and differentiated value proposition to its target customers in the real estate and construction sector:</p>
+<h3>Reduction of Financial Uncertainty</h3>
+<p>Traditional project planning in construction relies heavily on manual calculations, spreadsheets, and expert intuition. PriceVision replaces guesswork with data-driven predictions, significantly reducing the risk of budget deviations and unexpected cost overruns. By providing estimated ranges with confidence indicators, the system gives decision-makers a realistic view of potential financial outcomes.</p>
+<h3>Time Savings in the Planning Phase</h3>
+<p>Instead of spending days or weeks compiling and analyzing cost data manually, users can input project parameters and receive resource and cost projections within seconds. This accelerated planning cycle enables teams to evaluate multiple scenarios quickly and respond to changing project conditions with agility.</p>
+<h3>Actionable Insights Through EVM Integration</h3>
+<p>Unlike general-purpose project management tools, PriceVision integrates Earned Value Management directly into its analytical framework. This provides users with standardized performance metrics (CPI, SPI) and clear interpretations ("over budget," "under budget," "ahead of schedule"), transforming raw data into actionable intelligence for project oversight.</p>
+<h3>Accessibility and Ease of Use</h3>
+<p>PriceVision is designed for professional users who may not have a technical background in data science. The interface prioritizes clarity, with intuitive forms for data entry and visual dashboards that present complex predictions in an understandable format. This low learning curve ensures rapid adoption across teams.</p>
+<h3>Specialized Focus on Real Estate</h3>
+<p>While competitors like Autodesk Build and Smartsheet offer broad project management capabilities, PriceVision is specifically tailored for cost and resource estimation in real estate projects. This specialization allows for more relevant predictive models, industry-specific metrics, and a user experience aligned with the workflows of construction and real estate professionals.</p>
+<h3>Scalability and Future Integration</h3>
+<p>PriceVision is architecturally designed to grow with its users. The modular structure supports the addition of new predictive models, advanced analytics, and integration with external platforms such as the SICO 360 CRM. This forward-looking design ensures that the initial investment in PriceVision continues to deliver value as organizational needs evolve.</p>
+<h3>Key Benefits Summary</h3>
+
+Benefit | Description
+-- | --
+Accurate cost estimation | Data-driven predictions replace manual guesswork, reducing budget deviations.
+Resource optimization | Predictive models identify the materials and workforce needed, avoiding over- or under-allocation.
+Early deviation detection | EVM metrics flag cost and schedule issues before they become critical.
+Faster decision-making | Dashboards and visual reports provide instant access to actionable insights.
+Industry specialization | Tailored specifically for real estate and construction project dynamics.
+Future-ready architecture | RESTful APIs and modular design support CRM integration and feature expansion.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 # Functional Test Case Design
 <html>
