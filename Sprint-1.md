@@ -113,7 +113,7 @@ Future-ready architecture | RESTful APIs and modular design support CRM integrat
 
 <html>
 <body>
-<!--StartFragment--><h1 data-section-id="1syzhe7" data-start="312" data-end="354">Section 3. Functional Test Case Design (Integrated)</h1>
+<!--StartFragment--><h1 data-section-id="1syzhe7" data-start="312" data-end="354">Section 4. Functional Test Case Design (Integrated)</h1>
 <hr data-start="356" data-end="359">
 <h2 data-section-id="vuueny" data-start="361" data-end="411"><span role="text"><strong data-start="364" data-end="411">1. User Story 1 – Project Data Registration</strong></span></h2>
 <h3 data-section-id="11073bw" data-start="413" data-end="440"><span role="text"><strong data-start="417" data-end="440">Acceptance Criteria</strong></span></h3>
