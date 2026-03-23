@@ -265,3 +265,86 @@ CP-11 | Metrics correct | PASS
 <!--EndFragment-->
 </body>
 </html>
+# MVP Development – Sprint 1
+
+## Implemented Features
+
+During Sprint 1, the team successfully developed a Minimum Viable Product (MVP) that includes the core functionalities defined in the sprint backlog.
+
+The implemented features are:
+
+- Project data registration through a structured input form  
+- Validation of input data (required fields and logical constraints such as area and duration)  
+- Resource prediction based on project parameters  
+- Cost prediction with estimated ranges and confidence indicators  
+- Calculation of Earned Value Management (EVM) metrics (PV, EV, AC, CPI, SPI)  
+- Storage of project and prediction data  
+
+These features allow users to simulate project scenarios and obtain early insights into costs and resources.
+
+---
+
+## Data Considerations
+
+At this stage, the system uses a simulated dataset created by the team for development and testing purposes.
+
+This dataset does not represent real company data but allows validation of the system’s functionality, prediction logic, and user interaction.
+
+In future iterations, it is expected that real data will be provided by the company, which will enable:
+
+- More accurate predictions  
+- Better model training and validation  
+- Higher reliability in real-world scenarios  
+
+---
+
+## Functional Compliance
+
+Most of the user stories planned for Sprint 1 were successfully implemented and tested.
+
+Each feature is aligned with its corresponding user story and validated through functional test cases.
+
+Some issues were identified during testing:
+
+- Validation gaps in edge cases (e.g., allowing area = 0)  
+- Missing warnings for abnormal cost values  
+- Performance issues in prediction response time (> 5 seconds)  
+
+These issues have been documented as bugs and will be addressed in future sprints.
+
+---
+
+## Technical Development Management
+
+The development process followed good practices using Git for version control.
+
+The repository includes:
+
+- MVP source code  
+- Incremental commits reflecting development progress  
+- Use of branches for feature implementation  
+
+All functionalities developed during Sprint 1 are available in the repository.
+
+---
+
+## Pending Work and Improvements
+
+Although the MVP is functional, several improvements are planned:
+
+- Optimization of prediction performance  
+- Improvement of validation rules  
+- Enhancement of user interface and data visualization  
+- Integration with external systems (e.g., CRM platforms)  
+- Implementation of automated testing and CI/CD pipelines  
+- Integration of real datasets provided by the company  
+
+These improvements will be prioritized in upcoming sprints.
+
+---
+
+## Repository
+
+You can access the project repository here:
+
+https://github.com/Athina7-7/PriceVision.git
