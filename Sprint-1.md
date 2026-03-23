@@ -111,215 +111,723 @@ Future-ready architecture | RESTful APIs and modular design support CRM integrat
 </body>
 </html>
 
-# Functional Test Case Design
 <html>
 <body>
-<!--StartFragment--><h2 data-section-id="vuueny" data-start="225" data-end="275"><span role="text"><strong data-start="228" data-end="275">1. User Story 1 – Project Data Registration</strong></span></h2>
-<h3 data-section-id="11073bw" data-start="277" data-end="304"><span role="text"><strong data-start="281" data-end="304">Acceptance Criteria</strong></span></h3>
-<ul data-start="305" data-end="592">
-<li data-section-id="1yvhnja" data-start="305" data-end="410">
-<p data-start="307" data-end="410">Given the user accesses the form, when valid data is entered, then the system must store the project.</p>
+<!--StartFragment--><h1 data-section-id="1syzhe7" data-start="312" data-end="354">Functional Test Case Design (Integrated)</h1>
+<hr data-start="356" data-end="359">
+<h2 data-section-id="vuueny" data-start="361" data-end="411"><span role="text"><strong data-start="364" data-end="411">1. User Story 1 – Project Data Registration</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="413" data-end="440"><span role="text"><strong data-start="417" data-end="440">Acceptance Criteria</strong></span></h3>
+<ul data-start="441" data-end="728">
+<li data-section-id="1yvhnja" data-start="441" data-end="546">
+Given the user accesses the form, when valid data is entered, then the system must store the project.
 </li>
-<li data-section-id="1y6ro24" data-start="411" data-end="505">
-<p data-start="413" data-end="505">Given a required field is empty, when submitting, then an error message must be displayed.</p>
+<li data-section-id="1y6ro24" data-start="547" data-end="641">
+Given a required field is empty, when submitting, then an error message must be displayed.
 </li>
-<li data-section-id="1sgjj57" data-start="506" data-end="592">
-<p data-start="508" data-end="592">Given invalid values (area ≤ 0, duration ≤ 0), then validation errors must appear.</p>
-</li>
-</ul>
-<h3 data-section-id="1n0b9br" data-start="594" data-end="612"><span role="text"><strong data-start="598" data-end="612">Test Cases</strong></span></h3>
-<p data-start="614" data-end="651"><strong data-start="614" data-end="649">CP-01 – Successful Registration</strong></p>
-<ul data-start="652" data-end="728">
-<li data-section-id="1udy7ej" data-start="652" data-end="688">
-<p data-start="654" data-end="688">Steps: Enter valid data → Submit</p>
-</li>
-<li data-section-id="1iyn4qm" data-start="689" data-end="728">
-<p data-start="691" data-end="728">Expected: Project saved in database</p>
+<li data-section-id="1sgjj57" data-start="642" data-end="728">
+Given invalid values (area ≤ 0, duration ≤ 0), then validation errors must appear.
 </li>
 </ul>
-<p data-start="730" data-end="756"><strong data-start="730" data-end="754">CP-02 – Empty Fields</strong></p>
-<ul data-start="757" data-end="795">
-<li data-section-id="oic6tz" data-start="757" data-end="795">
-<p data-start="759" data-end="795">Expected: Error messages displayed</p>
+<h3 data-section-id="1n0b9br" data-start="730" data-end="748"><span role="text"><strong data-start="734" data-end="748">Test Cases</strong></span></h3>
+<p data-start="750" data-end="787"><strong data-start="750" data-end="785">CP-01 – Successful Registration</strong></p>
+<ul data-start="788" data-end="1120">
+<li data-section-id="1udy7ej" data-start="788" data-end="824">
+Steps: Enter valid data → Submit
+</li>
+<li data-section-id="1iyn4qm" data-start="825" data-end="864">
+Expected: Project saved in database
+</li>
+<li data-section-id="h85jvv" data-start="865" data-end="996">
+<strong data-start="867" data-end="888">Proof of Results:</strong>
+<ul data-start="893" data-end="996">
+<li data-section-id="1r3zv36" data-start="893" data-end="933">
+Database record created (ID visible)
+</li>
+<li data-section-id="gxhgjw" data-start="936" data-end="996">
+UI confirmation message (“Project created successfully”)
 </li>
 </ul>
-<p data-start="797" data-end="823"><strong data-start="797" data-end="821">CP-03 – Invalid Area</strong></p>
-<ul data-start="824" data-end="854">
-<li data-section-id="9g19i7" data-start="824" data-end="854">
-<p data-start="826" data-end="854">Expected: Validation error</p>
+</li>
+<li data-section-id="nz05b5" data-start="997" data-end="1120">
+<strong data-start="999" data-end="1018">Implementation:</strong>
+<ul data-start="1023" data-end="1120">
+<li data-section-id="yyyr7a" data-start="1023" data-end="1074">
+Manual test + POST request validation (Postman)
+</li>
+<li data-section-id="zd2bxz" data-start="1077" data-end="1120">
+Basic backend endpoint <code data-start="1102" data-end="1120">/projects/create</code>
 </li>
 </ul>
-<hr data-start="856" data-end="859">
-<h2 data-section-id="1rtggoh" data-start="861" data-end="901"><span role="text"><strong data-start="864" data-end="901">2. User Story 2 – Data Validation</strong></span></h2>
-<h3 data-section-id="11073bw" data-start="903" data-end="930"><span role="text"><strong data-start="907" data-end="930">Acceptance Criteria</strong></span></h3>
-<ul data-start="931" data-end="1065">
-<li data-section-id="15j6aw6" data-start="931" data-end="999">
-<p data-start="933" data-end="999">Given abnormal cost values, then the system must show a warning.</p>
-</li>
-<li data-section-id="1098nk4" data-start="1000" data-end="1065">
-<p data-start="1002" data-end="1065">Given inconsistent duration, then a visual alert must appear.</p>
 </li>
 </ul>
-<h3 data-section-id="1n0b9br" data-start="1067" data-end="1085"><span role="text"><strong data-start="1071" data-end="1085">Test Cases</strong></span></h3>
-<p data-start="1087" data-end="1118"><strong data-start="1087" data-end="1116">CP-04 – Cost Out of Range</strong></p>
-<ul data-start="1119" data-end="1165">
-<li data-section-id="1ftgpuf" data-start="1119" data-end="1165">
-<p data-start="1121" data-end="1165">Expected: Warning displayed (non-blocking)</p>
+<hr data-start="1122" data-end="1125">
+<p data-start="1127" data-end="1153"><strong data-start="1127" data-end="1151">CP-02 – Empty Fields</strong></p>
+<ul data-start="1154" data-end="1452">
+<li data-section-id="c5jpyb" data-start="1154" data-end="1201">
+Steps: Leave required fields empty → Submit
+</li>
+<li data-section-id="oic6tz" data-start="1202" data-end="1240">
+Expected: Error messages displayed
+</li>
+<li data-section-id="1i78q57" data-start="1241" data-end="1336">
+<strong data-start="1243" data-end="1264">Proof of Results:</strong>
+<ul data-start="1269" data-end="1336">
+<li data-section-id="nx120e" data-start="1269" data-end="1314">
+UI shows validation messages under fields
+</li>
+<li data-section-id="12mf3m8" data-start="1317" data-end="1336">
+No DB insertion
 </li>
 </ul>
-<p data-start="1167" data-end="1202"><strong data-start="1167" data-end="1200">CP-05 – Inconsistent Duration</strong></p>
-<ul data-start="1203" data-end="1232">
-<li data-section-id="1pv9ra1" data-start="1203" data-end="1232">
-<p data-start="1205" data-end="1232">Expected: Alert displayed</p>
+</li>
+<li data-section-id="pph5gb" data-start="1337" data-end="1452">
+<strong data-start="1339" data-end="1358">Implementation:</strong>
+<ul data-start="1363" data-end="1452">
+<li data-section-id="s59s1c" data-start="1363" data-end="1418">
+Frontend validation (Angular forms / HTML required)
+</li>
+<li data-section-id="17ahv4b" data-start="1421" data-end="1452">
+Backend validation fallback
 </li>
 </ul>
-<hr data-start="1234" data-end="1237">
-<h2 data-section-id="1qqfml1" data-start="1239" data-end="1283"><span role="text"><strong data-start="1242" data-end="1283">3. User Story 3 – Resource Prediction</strong></span></h2>
-<h3 data-section-id="11073bw" data-start="1285" data-end="1312"><span role="text"><strong data-start="1289" data-end="1312">Acceptance Criteria</strong></span></h3>
-<ul data-start="1313" data-end="1452">
-<li data-section-id="15anxxs" data-start="1313" data-end="1400">
-<p data-start="1315" data-end="1400">Given valid inputs, when prediction is executed, then resources must be calculated.</p>
-</li>
-<li data-section-id="9ekqf3" data-start="1401" data-end="1452">
-<p data-start="1403" data-end="1452">The system must respond in less than 5 seconds.</p>
 </li>
 </ul>
-<h3 data-section-id="1n0b9br" data-start="1454" data-end="1472"><span role="text"><strong data-start="1458" data-end="1472">Test Cases</strong></span></h3>
-<p data-start="1474" data-end="1508"><strong data-start="1474" data-end="1506">CP-06 – Resource Calculation</strong></p>
-<ul data-start="1509" data-end="1552">
-<li data-section-id="b4eeov" data-start="1509" data-end="1552">
-<p data-start="1511" data-end="1552">Expected: Materials and labor estimated</p>
+<hr data-start="1454" data-end="1457">
+<p data-start="1459" data-end="1485"><strong data-start="1459" data-end="1483">CP-03 – Invalid Area</strong></p>
+<ul data-start="1486" data-end="1711">
+<li data-section-id="zbdx7r" data-start="1486" data-end="1520">
+Steps: Enter area = 0 → Submit
+</li>
+<li data-section-id="9g19i7" data-start="1521" data-end="1551">
+Expected: Validation error
+</li>
+<li data-section-id="5fixf8" data-start="1552" data-end="1628">
+<strong data-start="1554" data-end="1575">Proof of Results:</strong>
+<ul data-start="1580" data-end="1628">
+<li data-section-id="q3pkxq" data-start="1580" data-end="1628">
+Error message: “Area must be greater than 0”
 </li>
 </ul>
-<p data-start="1554" data-end="1581"><strong data-start="1554" data-end="1579">CP-07 – Response Time</strong></p>
-<ul data-start="1582" data-end="1607">
-<li data-section-id="y307ie" data-start="1582" data-end="1607">
-<p data-start="1584" data-end="1607">Expected: &lt; 5 seconds</p>
+</li>
+<li data-section-id="2ourbv" data-start="1629" data-end="1711">
+<strong data-start="1631" data-end="1650">Implementation:</strong>
+<ul data-start="1655" data-end="1711">
+<li data-section-id="usjhw" data-start="1655" data-end="1711">
+Numeric validation in backend (PHP validation rules)
 </li>
 </ul>
-<p data-start="1609" data-end="1635"><strong data-start="1609" data-end="1633">CP-08 – Data Storage</strong></p>
-<ul data-start="1636" data-end="1666">
-<li data-section-id="jhq4vw" data-start="1636" data-end="1666">
-<p data-start="1638" data-end="1666">Expected: Prediction saved</p>
 </li>
 </ul>
-<hr data-start="1668" data-end="1671">
-<h2 data-section-id="ok9kid" data-start="1673" data-end="1713"><span role="text"><strong data-start="1676" data-end="1713">4. User Story 5 – Cost Prediction</strong></span></h2>
-<h3 data-section-id="11073bw" data-start="1715" data-end="1742"><span role="text"><strong data-start="1719" data-end="1742">Acceptance Criteria</strong></span></h3>
-<ul data-start="1743" data-end="1861">
-<li data-section-id="kbi6re" data-start="1743" data-end="1816">
-<p data-start="1745" data-end="1816">Given a valid project, then the system must generate cost prediction.</p>
+<hr data-start="1713" data-end="1716">
+<hr data-start="1718" data-end="1721">
+<h2 data-section-id="1rtggoh" data-start="1723" data-end="1763"><span role="text"><strong data-start="1726" data-end="1763">2. User Story 2 – Data Validation</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="1765" data-end="1792"><span role="text"><strong data-start="1769" data-end="1792">Acceptance Criteria</strong></span></h3>
+<ul data-start="1793" data-end="1927">
+<li data-section-id="15j6aw6" data-start="1793" data-end="1861">
+Given abnormal cost values, then the system must show a warning.
 </li>
-<li data-section-id="1vwtoud" data-start="1817" data-end="1861">
-<p data-start="1819" data-end="1861">Must display range and confidence level.</p>
-</li>
-</ul>
-<h3 data-section-id="1n0b9br" data-start="1863" data-end="1881"><span role="text"><strong data-start="1867" data-end="1881">Test Cases</strong></span></h3>
-<p data-start="1883" data-end="1912"><strong data-start="1883" data-end="1910">CP-09 – Cost Prediction</strong></p>
-<ul data-start="1913" data-end="1951">
-<li data-section-id="e8zxq" data-start="1913" data-end="1951">
-<p data-start="1915" data-end="1951">Expected: Estimated cost displayed</p>
+<li data-section-id="1098nk4" data-start="1862" data-end="1927">
+Given inconsistent duration, then a visual alert must appear.
 </li>
 </ul>
-<p data-start="1953" data-end="1980"><strong data-start="1953" data-end="1978">CP-10 – Range Display</strong></p>
-<ul data-start="1981" data-end="2019">
-<li data-section-id="pl71yk" data-start="1981" data-end="2019">
-<p data-start="1983" data-end="2019">Expected: Min and max values shown</p>
+<h3 data-section-id="1n0b9br" data-start="1929" data-end="1947"><span role="text"><strong data-start="1933" data-end="1947">Test Cases</strong></span></h3>
+<p data-start="1949" data-end="1980"><strong data-start="1949" data-end="1978">CP-04 – Cost Out of Range</strong></p>
+<ul data-start="1981" data-end="2234">
+<li data-section-id="1557e4d" data-start="1981" data-end="2017">
+Steps: Enter extremely high cost
+</li>
+<li data-section-id="1ftgpuf" data-start="2018" data-end="2064">
+Expected: Warning displayed (non-blocking)
+</li>
+<li data-section-id="utrnef" data-start="2065" data-end="2158">
+<strong data-start="2067" data-end="2088">Proof of Results:</strong>
+<ul data-start="2093" data-end="2158">
+<li data-section-id="1j5mj8k" data-start="2093" data-end="2127">
+Warning banner or icon appears
+</li>
+<li data-section-id="1ajdzrq" data-start="2130" data-end="2158">
+Submission still allowed
 </li>
 </ul>
-<hr data-start="2021" data-end="2024">
-<h2 data-section-id="xnyiyp" data-start="2026" data-end="2062"><span role="text"><strong data-start="2029" data-end="2062">5. User Story 7 – EVM Metrics</strong></span></h2>
-<h3 data-section-id="11073bw" data-start="2064" data-end="2091"><span role="text"><strong data-start="2068" data-end="2091">Acceptance Criteria</strong></span></h3>
-<ul data-start="2092" data-end="2214">
-<li data-section-id="ibz0ok" data-start="2092" data-end="2161">
-<p data-start="2094" data-end="2161">Given project data, then PV, EV, AC, CPI, SPI must be calculated.</p>
 </li>
-<li data-section-id="1hxv1hw" data-start="2162" data-end="2214">
-<p data-start="2164" data-end="2214">The system must show performance interpretation.</p>
+<li data-section-id="o1mzzs" data-start="2159" data-end="2234">
+<strong data-start="2161" data-end="2180">Implementation:</strong>
+<ul data-start="2185" data-end="2234">
+<li data-section-id="n5v92v" data-start="2185" data-end="2234">
+Rule-based validation (thresholds in backend)
 </li>
 </ul>
-<h3 data-section-id="1n0b9br" data-start="2216" data-end="2234"><span role="text"><strong data-start="2220" data-end="2234">Test Cases</strong></span></h3>
-<p data-start="2236" data-end="2265"><strong data-start="2236" data-end="2263">CP-11 – EVM Calculation</strong></p>
-<ul data-start="2266" data-end="2295">
-<li data-section-id="1kbq7j9" data-start="2266" data-end="2295">
-<p data-start="2268" data-end="2295">Expected: Correct metrics</p>
 </li>
 </ul>
-<p data-start="2297" data-end="2325"><strong data-start="2297" data-end="2323">CP-12 – Interpretation</strong></p>
-<ul data-start="2326" data-end="2381">
-<li data-section-id="s6eo98" data-start="2326" data-end="2381">
-<p data-start="2328" data-end="2381">Expected: “Over budget” or “Under budget” displayed</p>
+<hr data-start="2236" data-end="2239">
+<p data-start="2241" data-end="2276"><strong data-start="2241" data-end="2274">CP-05 – Inconsistent Duration</strong></p>
+<ul data-start="2277" data-end="2507">
+<li data-section-id="szhbnk" data-start="2277" data-end="2322">
+Steps: Enter unrealistic duration vs size
+</li>
+<li data-section-id="1pv9ra1" data-start="2323" data-end="2352">
+Expected: Alert displayed
+</li>
+<li data-section-id="txs0s1" data-start="2353" data-end="2422">
+<strong data-start="2355" data-end="2376">Proof of Results:</strong>
+<ul data-start="2381" data-end="2422">
+<li data-section-id="1cwj03f" data-start="2381" data-end="2422">
+Visual alert (UI highlight / message)
 </li>
 </ul>
-<p data-start="2383" data-end="2409"><strong data-start="2383" data-end="2407">CP-13 – Data Storage</strong></p>
-<ul data-start="2410" data-end="2437">
-<li data-section-id="fc629j" data-start="2410" data-end="2437">
-<p data-start="2412" data-end="2437">Expected: Records saved</p>
+</li>
+<li data-section-id="1k0y9sp" data-start="2423" data-end="2507">
+<strong data-start="2425" data-end="2444">Implementation:</strong>
+<ul data-start="2449" data-end="2507">
+<li data-section-id="x24xbq" data-start="2449" data-end="2507">
+Simple heuristic rule (e.g., duration &lt; min threshold)
 </li>
 </ul>
-<hr data-start="2439" data-end="2442">
-<h1 data-section-id="1l4jjrl" data-start="2444" data-end="2473"><span role="text"><strong data-start="2446" data-end="2473">Test Execution Evidence</strong></span></h1>
+</li>
+</ul>
+<hr data-start="2509" data-end="2512">
+<hr data-start="2514" data-end="2517">
+<h2 data-section-id="1qqfml1" data-start="2519" data-end="2563"><span role="text"><strong data-start="2522" data-end="2563">3. User Story 3 – Resource Prediction</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="2565" data-end="2592"><span role="text"><strong data-start="2569" data-end="2592">Acceptance Criteria</strong></span></h3>
+<ul data-start="2593" data-end="2732">
+<li data-section-id="15anxxs" data-start="2593" data-end="2680">
+Given valid inputs, when prediction is executed, then resources must be calculated.
+</li>
+<li data-section-id="9ekqf3" data-start="2681" data-end="2732">
+The system must respond in less than 5 seconds.
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="2734" data-end="2752"><span role="text"><strong data-start="2738" data-end="2752">Test Cases</strong></span></h3>
+<p data-start="2754" data-end="2788"><strong data-start="2754" data-end="2786">CP-06 – Resource Calculation</strong></p>
+<ul data-start="2789" data-end="3076">
+<li data-section-id="zo5uwp" data-start="2789" data-end="2818">
+Steps: Execute prediction
+</li>
+<li data-section-id="b4eeov" data-start="2819" data-end="2862">
+Expected: Materials and labor estimated
+</li>
+<li data-section-id="1u378az" data-start="2863" data-end="2957">
+<strong data-start="2865" data-end="2886">Proof of Results:</strong>
+<ul data-start="2891" data-end="2957">
+<li data-section-id="e06itl" data-start="2891" data-end="2931">
+JSON response with calculated values
+</li>
+<li data-section-id="1rswdbb" data-start="2934" data-end="2957">
+UI displays results
+</li>
+</ul>
+</li>
+<li data-section-id="1m7nzez" data-start="2958" data-end="3076">
+<strong data-start="2960" data-end="2979">Implementation:</strong>
+<ul data-start="2984" data-end="3076">
+<li data-section-id="oac22" data-start="2984" data-end="3025">
+Backend function <code data-start="3003" data-end="3023">/predict/resources</code>
+</li>
+<li data-section-id="4s14rl" data-start="3028" data-end="3076">
+Mock logic (early-stage estimation formulas)
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="3078" data-end="3081">
+<p data-start="3083" data-end="3110"><strong data-start="3083" data-end="3108">CP-07 – Response Time</strong></p>
+<ul data-start="3111" data-end="3325">
+<li data-section-id="1wxdem6" data-start="3111" data-end="3140">
+Steps: Trigger prediction
+</li>
+<li data-section-id="y307ie" data-start="3141" data-end="3166">
+Expected: &lt; 5 seconds
+</li>
+<li data-section-id="1yatknk" data-start="3167" data-end="3249">
+<strong data-start="3169" data-end="3190">Proof of Results:</strong>
+<ul data-start="3195" data-end="3249">
+<li data-section-id="1gx9gii" data-start="3195" data-end="3249">
+Measured response time (DevTools / Postman timing)
+</li>
+</ul>
+</li>
+<li data-section-id="1q3ahoq" data-start="3250" data-end="3325">
+<strong data-start="3252" data-end="3271">Implementation:</strong>
+<ul data-start="3276" data-end="3325">
+<li data-section-id="1v01xhh" data-start="3276" data-end="3325">
+Basic performance check (no optimization yet)
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="3327" data-end="3330">
+<p data-start="3332" data-end="3358"><strong data-start="3332" data-end="3356">CP-08 – Data Storage</strong></p>
+<ul data-start="3359" data-end="3546">
+<li data-section-id="4snm0f" data-start="3359" data-end="3384">
+Steps: Run prediction
+</li>
+<li data-section-id="jhq4vw" data-start="3385" data-end="3415">
+Expected: Prediction saved
+</li>
+<li data-section-id="9ll4km" data-start="3416" data-end="3485">
+<strong data-start="3418" data-end="3439">Proof of Results:</strong>
+<ul data-start="3444" data-end="3485">
+<li data-section-id="xelt4c" data-start="3444" data-end="3485">
+Entry stored in DB (prediction table)
+</li>
+</ul>
+</li>
+<li data-section-id="735ztj" data-start="3486" data-end="3546">
+<strong data-start="3488" data-end="3507">Implementation:</strong>
+<ul data-start="3512" data-end="3546">
+<li data-section-id="dc027s" data-start="3512" data-end="3546">
+Insert query after calculation
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="3548" data-end="3551">
+<hr data-start="3553" data-end="3556">
+<h2 data-section-id="1v8in86" data-start="3558" data-end="3626"><span role="text"><strong data-start="3561" data-end="3626">4. User Story 4 – Authentication (NEW – Integrated from Plan)</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="3628" data-end="3655"><span role="text"><strong data-start="3632" data-end="3655">Acceptance Criteria</strong></span></h3>
+<ul data-start="3656" data-end="3761">
+<li data-section-id="1yt6mpn" data-start="3656" data-end="3708">
+User must be able to register, login, and logout
+</li>
+<li data-section-id="18nmjof" data-start="3709" data-end="3761">
+Unauthorized users cannot access protected views
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="3763" data-end="3781"><span role="text"><strong data-start="3767" data-end="3781">Test Cases</strong></span></h3>
+<p data-start="3783" data-end="3814"><strong data-start="3783" data-end="3812">CP-14 – User Registration</strong></p>
+<ul data-start="3815" data-end="4059">
+<li data-section-id="63fg2b" data-start="3815" data-end="3858">
+Steps: Enter valid credentials → Submit
+</li>
+<li data-section-id="z0kxzx" data-start="3859" data-end="3885">
+Expected: User created
+</li>
+<li data-section-id="yhgiex" data-start="3886" data-end="3958">
+<strong data-start="3888" data-end="3909">Proof of Results:</strong>
+<ul data-start="3914" data-end="3958">
+<li data-section-id="5tf9x8" data-start="3914" data-end="3936">
+User appears in DB
+</li>
+<li data-section-id="i5a5cw" data-start="3939" data-end="3958">
+Success message
+</li>
+</ul>
+</li>
+<li data-section-id="1nmghtg" data-start="3959" data-end="4059">
+<strong data-start="3961" data-end="3980">Implementation:</strong>
+<ul data-start="3985" data-end="4059">
+<li data-section-id="ewwhaa" data-start="3985" data-end="4018">
+PHP endpoint <code data-start="4000" data-end="4016">/auth/register</code>
+</li>
+<li data-section-id="3sj5li" data-start="4021" data-end="4059">
+Password hashing (<code data-start="4041" data-end="4056">password_hash</code>)
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="4061" data-end="4064">
+<p data-start="4066" data-end="4093"><strong data-start="4066" data-end="4091">CP-15 – Login Success</strong></p>
+<ul data-start="4094" data-end="4289">
+<li data-section-id="1bfbn25" data-start="4094" data-end="4122">
+Steps: Valid credentials
+</li>
+<li data-section-id="gwzmdj" data-start="4123" data-end="4151">
+Expected: Access granted
+</li>
+<li data-section-id="2ahakq" data-start="4152" data-end="4233">
+<strong data-start="4154" data-end="4175">Proof of Results:</strong>
+<ul data-start="4180" data-end="4233">
+<li data-section-id="snhx9e" data-start="4180" data-end="4205">
+Session/token created
+</li>
+<li data-section-id="1b1tp59" data-start="4208" data-end="4233">
+Redirect to dashboard
+</li>
+</ul>
+</li>
+<li data-section-id="kf8ce1" data-start="4234" data-end="4289">
+<strong data-start="4236" data-end="4255">Implementation:</strong>
+<ul data-start="4260" data-end="4289">
+<li data-section-id="1n3ks8m" data-start="4260" data-end="4289">
+Session-based or JWT auth
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="4291" data-end="4294">
+<p data-start="4296" data-end="4323"><strong data-start="4296" data-end="4321">CP-16 – Login Failure</strong></p>
+<ul data-start="4324" data-end="4511">
+<li data-section-id="aciepp" data-start="4324" data-end="4351">
+Steps: Invalid password
+</li>
+<li data-section-id="binegv" data-start="4352" data-end="4379">
+Expected: Error message
+</li>
+<li data-section-id="4zqoav" data-start="4380" data-end="4439">
+<strong data-start="4382" data-end="4403">Proof of Results:</strong>
+<ul data-start="4408" data-end="4439">
+<li data-section-id="1g7ttn1" data-start="4408" data-end="4439">
+“Invalid credentials” shown
+</li>
+</ul>
+</li>
+<li data-section-id="ydxuhj" data-start="4440" data-end="4511">
+<strong data-start="4442" data-end="4461">Implementation:</strong>
+<ul data-start="4466" data-end="4511">
+<li data-section-id="1bj8o48" data-start="4466" data-end="4511">
+Password verification (<code data-start="4491" data-end="4508">password_verify</code>)
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="4513" data-end="4516">
+<p data-start="4518" data-end="4551"><strong data-start="4518" data-end="4549">CP-17 – Unauthorized Access</strong></p>
+<ul data-start="4552" data-end="4744">
+<li data-section-id="ll0tl7" data-start="4552" data-end="4599">
+Steps: Access protected route without login
+</li>
+<li data-section-id="5hsfwu" data-start="4600" data-end="4631">
+Expected: Redirect to login
+</li>
+<li data-section-id="gf7144" data-start="4632" data-end="4692">
+<strong data-start="4634" data-end="4655">Proof of Results:</strong>
+<ul data-start="4660" data-end="4692">
+<li data-section-id="gve2ge" data-start="4660" data-end="4692">
+HTTP 401 / redirect observed
+</li>
+</ul>
+</li>
+<li data-section-id="17w9wo9" data-start="4693" data-end="4744">
+<strong data-start="4695" data-end="4714">Implementation:</strong>
+<ul data-start="4719" data-end="4744">
+<li data-section-id="1k8uobq" data-start="4719" data-end="4744">
+Middleware/auth guard
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="4746" data-end="4749">
+<hr data-start="4751" data-end="4754">
+<h2 data-section-id="8rdfkk" data-start="4756" data-end="4796"><span role="text"><strong data-start="4759" data-end="4796">5. User Story 5 – Cost Prediction</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="4798" data-end="4825"><span role="text"><strong data-start="4802" data-end="4825">Acceptance Criteria</strong></span></h3>
+<ul data-start="4826" data-end="4944">
+<li data-section-id="kbi6re" data-start="4826" data-end="4899">
+Given a valid project, then the system must generate cost prediction.
+</li>
+<li data-section-id="1vwtoud" data-start="4900" data-end="4944">
+Must display range and confidence level.
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="4946" data-end="4964"><span role="text"><strong data-start="4950" data-end="4964">Test Cases</strong></span></h3>
+<p data-start="4966" data-end="4995"><strong data-start="4966" data-end="4993">CP-09 – Cost Prediction</strong></p>
+<ul data-start="4996" data-end="5148">
+<li data-section-id="e8zxq" data-start="4996" data-end="5034">
+Expected: Estimated cost displayed
+</li>
+<li data-section-id="4j4itw" data-start="5035" data-end="5089">
+<strong data-start="5037" data-end="5058">Proof of Results:</strong>
+<ul data-start="5063" data-end="5089">
+<li data-section-id="l7u6zi" data-start="5063" data-end="5089">
+Cost value shown in UI
+</li>
+</ul>
+</li>
+<li data-section-id="88pcrt" data-start="5090" data-end="5148">
+<strong data-start="5092" data-end="5111">Implementation:</strong>
+<ul data-start="5116" data-end="5148">
+<li data-section-id="1fly2me" data-start="5116" data-end="5148">
+Backend calculation endpoint
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="5150" data-end="5153">
+<p data-start="5155" data-end="5182"><strong data-start="5155" data-end="5180">CP-10 – Range Display</strong></p>
+<ul data-start="5183" data-end="5337">
+<li data-section-id="pl71yk" data-start="5183" data-end="5221">
+Expected: Min and max values shown
+</li>
+<li data-section-id="zlhir0" data-start="5222" data-end="5284">
+<strong data-start="5224" data-end="5245">Proof of Results:</strong>
+<ul data-start="5250" data-end="5284">
+<li data-section-id="mm27ty" data-start="5250" data-end="5284">
+UI shows range (e.g., $X – $Y)
+</li>
+</ul>
+</li>
+<li data-section-id="hubrac" data-start="5285" data-end="5337">
+<strong data-start="5287" data-end="5306">Implementation:</strong>
+<ul data-start="5311" data-end="5337">
+<li data-section-id="ss76tn" data-start="5311" data-end="5337">
+Return structured JSON
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="5339" data-end="5342">
+<hr data-start="5344" data-end="5347">
+<h2 data-section-id="9xnt7d" data-start="5349" data-end="5403"><span role="text"><strong data-start="5352" data-end="5403">6. User Story 6 – Navigation (NEW – Integrated)</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="5405" data-end="5432"><span role="text"><strong data-start="5409" data-end="5432">Acceptance Criteria</strong></span></h3>
+<ul data-start="5433" data-end="5503">
+<li data-section-id="1cchhgk" data-start="5433" data-end="5478">
+User must navigate between tabs correctly
+</li>
+<li data-section-id="1s1gk0j" data-start="5479" data-end="5503">
+Session must persist
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="5505" data-end="5523"><span role="text"><strong data-start="5509" data-end="5523">Test Cases</strong></span></h3>
+<p data-start="5525" data-end="5553"><strong data-start="5525" data-end="5551">CP-18 – Tab Navigation</strong></p>
+<ul data-start="5554" data-end="5716">
+<li data-section-id="nbfnp5" data-start="5554" data-end="5575">
+Steps: Click tabs
+</li>
+<li data-section-id="ckh1ko" data-start="5576" data-end="5609">
+Expected: Correct view loaded
+</li>
+<li data-section-id="ppvfpl" data-start="5610" data-end="5670">
+<strong data-start="5612" data-end="5633">Proof of Results:</strong>
+<ul data-start="5638" data-end="5670">
+<li data-section-id="1funkjn" data-start="5638" data-end="5670">
+UI content changes correctly
+</li>
+</ul>
+</li>
+<li data-section-id="w75sp" data-start="5671" data-end="5716">
+<strong data-start="5673" data-end="5692">Implementation:</strong>
+<ul data-start="5697" data-end="5716">
+<li data-section-id="h707di" data-start="5697" data-end="5716">
+Angular routing
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="5718" data-end="5721">
+<p data-start="5723" data-end="5756"><strong data-start="5723" data-end="5754">CP-19 – Session Persistence</strong></p>
+<ul data-start="5757" data-end="5937">
+<li data-section-id="5xl6cd" data-start="5757" data-end="5780">
+Steps: Refresh page
+</li>
+<li data-section-id="8p8k8n" data-start="5781" data-end="5817">
+Expected: User remains logged in
+</li>
+<li data-section-id="mzfx9s" data-start="5818" data-end="5875">
+<strong data-start="5820" data-end="5841">Proof of Results:</strong>
+<ul data-start="5846" data-end="5875">
+<li data-section-id="1ol58ca" data-start="5846" data-end="5875">
+Token/session still valid
+</li>
+</ul>
+</li>
+<li data-section-id="yqh971" data-start="5876" data-end="5937">
+<strong data-start="5878" data-end="5897">Implementation:</strong>
+<ul data-start="5902" data-end="5937">
+<li data-section-id="si2y9u" data-start="5902" data-end="5937">
+LocalStorage / session handling
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="5939" data-end="5942">
+<hr data-start="5944" data-end="5947">
+<h2 data-section-id="621qmb" data-start="5949" data-end="5985"><span role="text"><strong data-start="5952" data-end="5985">7. User Story 7 – EVM Metrics</strong></span></h2>
+<h3 data-section-id="11073bw" data-start="5987" data-end="6014"><span role="text"><strong data-start="5991" data-end="6014">Acceptance Criteria</strong></span></h3>
+<ul data-start="6015" data-end="6137">
+<li data-section-id="ibz0ok" data-start="6015" data-end="6084">
+Given project data, then PV, EV, AC, CPI, SPI must be calculated.
+</li>
+<li data-section-id="1hxv1hw" data-start="6085" data-end="6137">
+The system must show performance interpretation.
+</li>
+</ul>
+<h3 data-section-id="1n0b9br" data-start="6139" data-end="6157"><span role="text"><strong data-start="6143" data-end="6157">Test Cases</strong></span></h3>
+<p data-start="6159" data-end="6188"><strong data-start="6159" data-end="6186">CP-11 – EVM Calculation</strong></p>
+<ul data-start="6189" data-end="6338">
+<li data-section-id="1kbq7j9" data-start="6189" data-end="6218">
+Expected: Correct metrics
+</li>
+<li data-section-id="10sk1oq" data-start="6219" data-end="6281">
+<strong data-start="6221" data-end="6242">Proof of Results:</strong>
+<ul data-start="6247" data-end="6281">
+<li data-section-id="but11c" data-start="6247" data-end="6281">
+Values match expected formulas
+</li>
+</ul>
+</li>
+<li data-section-id="zjixg0" data-start="6282" data-end="6338">
+<strong data-start="6284" data-end="6303">Implementation:</strong>
+<ul data-start="6308" data-end="6338">
+<li data-section-id="blyr5r" data-start="6308" data-end="6338">
+Backend calculation module
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="6340" data-end="6343">
+<p data-start="6345" data-end="6373"><strong data-start="6345" data-end="6371">CP-12 – Interpretation</strong></p>
+<ul data-start="6374" data-end="6540">
+<li data-section-id="s6eo98" data-start="6374" data-end="6429">
+Expected: “Over budget” or “Under budget” displayed
+</li>
+<li data-section-id="1n4fb9r" data-start="6430" data-end="6484">
+<strong data-start="6432" data-end="6453">Proof of Results:</strong>
+<ul data-start="6458" data-end="6484">
+<li data-section-id="1wki9fp" data-start="6458" data-end="6484">
+Text label shown in UI
+</li>
+</ul>
+</li>
+<li data-section-id="n3hbvj" data-start="6485" data-end="6540">
+<strong data-start="6487" data-end="6506">Implementation:</strong>
+<ul data-start="6511" data-end="6540">
+<li data-section-id="edqyvk" data-start="6511" data-end="6540">
+Rule-based interpretation
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="6542" data-end="6545">
+<p data-start="6547" data-end="6573"><strong data-start="6547" data-end="6571">CP-13 – Data Storage</strong></p>
+<ul data-start="6574" data-end="6693">
+<li data-section-id="fc629j" data-start="6574" data-end="6601">
+Expected: Records saved
+</li>
+<li data-section-id="1lkinj9" data-start="6602" data-end="6650">
+<strong data-start="6604" data-end="6625">Proof of Results:</strong>
+<ul data-start="6630" data-end="6650">
+<li data-section-id="1n59167" data-start="6630" data-end="6650">
+DB entries exist
+</li>
+</ul>
+</li>
+<li data-section-id="iqclzu" data-start="6651" data-end="6693">
+<strong data-start="6653" data-end="6672">Implementation:</strong>
+<ul data-start="6677" data-end="6693">
+<li data-section-id="d3gwvp" data-start="6677" data-end="6693">
+Insert query
+</li>
+</ul>
+</li>
+</ul>
+<hr data-start="6695" data-end="6698">
+<hr data-start="6700" data-end="6703">
+<h1 data-section-id="1l4jjrl" data-start="6705" data-end="6734"><span role="text"><strong data-start="6707" data-end="6734">Test Execution Evidence</strong></span></h1>
 <div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Test Case | Result | Status
--- | -- | --
-CP-01 | Project saved | PASS
-CP-02 | Errors shown | PASS
-CP-06 | Resources calculated | PASS
-CP-11 | Metrics correct | PASS
+
+| Test Case | Result | Status | Evidence |
+|-----------|--------|--------|----------|
+| CP-01 | Project saved | PASS | DB record + UI message |
+| CP-02 | Errors shown | PASS | Form validation UI |
+| CP-06 | Resources calculated | PASS | JSON response |
+| CP-11 | Metrics correct | PASS | Verified values |
+| CP-15 | Login works | PASS | Session created |
+| CP-17 | Access blocked | PASS | Redirect observed |
 
 </div></div>
-<hr data-start="2679" data-end="2682">
-<h1 data-section-id="1i21d08" data-start="2684" data-end="2700"><span role="text"><strong data-start="2686" data-end="2700">Bug Report</strong></span></h1>
-<p data-start="2702" data-end="2714"><strong data-start="2702" data-end="2712">BUG-01</strong></p>
-<ul data-start="2715" data-end="2785">
-<li data-section-id="1tt8kfy" data-start="2715" data-end="2741">
-<p data-start="2717" data-end="2741">Related: CP-03 / HU-01</p>
+<hr data-start="7093" data-end="7096">
+<h1 data-section-id="1i21d08" data-start="7098" data-end="7114"><span role="text"><strong data-start="7100" data-end="7114">Bug Report</strong></span></h1>
+<p data-start="7116" data-end="7128"><strong data-start="7116" data-end="7126">BUG-01</strong></p>
+<ul data-start="7129" data-end="7199">
+<li data-section-id="1tt8kfy" data-start="7129" data-end="7155">
+Related: CP-03 / HU-01
 </li>
-<li data-section-id="1k0q7vf" data-start="2742" data-end="2768">
-<p data-start="2744" data-end="2768">Issue: Allows area = 0</p>
+<li data-section-id="1k0q7vf" data-start="7156" data-end="7182">
+Issue: Allows area = 0
 </li>
-<li data-section-id="12zjedu" data-start="2769" data-end="2785">
-<p data-start="2771" data-end="2785">Status: Open</p>
-</li>
-</ul>
-<p data-start="2787" data-end="2799"><strong data-start="2787" data-end="2797">BUG-02</strong></p>
-<ul data-start="2800" data-end="2889">
-<li data-section-id="oh7bi2" data-start="2800" data-end="2826">
-<p data-start="2802" data-end="2826">Related: CP-04 / HU-02</p>
-</li>
-<li data-section-id="iphqhy" data-start="2827" data-end="2865">
-<p data-start="2829" data-end="2865">Issue: No warning for extreme cost</p>
-</li>
-<li data-section-id="g0skws" data-start="2866" data-end="2889">
-<p data-start="2868" data-end="2889">Status: In Progress</p>
+<li data-section-id="12zjedu" data-start="7183" data-end="7199">
+Status: Open
 </li>
 </ul>
-<p data-start="2891" data-end="2903"><strong data-start="2891" data-end="2901">BUG-03</strong></p>
-<ul data-start="2904" data-end="2984">
-<li data-section-id="vb6zg8" data-start="2904" data-end="2930">
-<p data-start="2906" data-end="2930">Related: CP-07 / HU-03</p>
+<hr data-start="7201" data-end="7204">
+<p data-start="7206" data-end="7218"><strong data-start="7206" data-end="7216">BUG-02</strong></p>
+<ul data-start="7219" data-end="7308">
+<li data-section-id="oh7bi2" data-start="7219" data-end="7245">
+Related: CP-04 / HU-02
 </li>
-<li data-section-id="wue5f9" data-start="2931" data-end="2967">
-<p data-start="2933" data-end="2967">Issue: Response time &gt; 5 seconds</p>
+<li data-section-id="iphqhy" data-start="7246" data-end="7284">
+Issue: No warning for extreme cost
 </li>
-<li data-section-id="12zjedu" data-start="2968" data-end="2984">
-<p data-start="2970" data-end="2984">Status: Open</p>
-</li>
-</ul>
-<hr data-start="2986" data-end="2989">
-<h1 data-section-id="hqy9ve" data-start="2991" data-end="3025"><span role="text"><strong data-start="2993" data-end="3025">Traceability (HU – CP – Bug)</strong></span></h1>
-<ul data-start="3027" data-end="3107">
-<li data-section-id="6itlso" data-start="3027" data-end="3053">
-<p data-start="3029" data-end="3053">HU-01 → CP-03 → BUG-01</p>
-</li>
-<li data-section-id="9v63tr" data-start="3054" data-end="3080">
-<p data-start="3056" data-end="3080">HU-02 → CP-04 → BUG-02</p>
-</li>
-<li data-section-id="1j25cnw" data-start="3081" data-end="3107">
-<p data-start="3083" data-end="3107">HU-03 → CP-07 → BUG-03</p>
+<li data-section-id="g0skws" data-start="7285" data-end="7308">
+Status: In Progress
 </li>
 </ul>
-<!--EndFragment-->
+<hr data-start="7310" data-end="7313">
+<p data-start="7315" data-end="7327"><strong data-start="7315" data-end="7325">BUG-03</strong></p>
+<ul data-start="7328" data-end="7408">
+<li data-section-id="vb6zg8" data-start="7328" data-end="7354">
+Related: CP-07 / HU-03
+</li>
+<li data-section-id="wue5f9" data-start="7355" data-end="7391">
+Issue: Response time &gt; 5 seconds
+</li>
+<li data-section-id="12zjedu" data-start="7392" data-end="7408">
+Status: Open
+</li>
+</ul>
+<hr data-start="7410" data-end="7413">
+<h1 data-section-id="hqy9ve" data-start="7415" data-end="7449"><span role="text"><strong data-start="7417" data-end="7449">Traceability (HU – CP – Bug)</strong></span></h1>
+<ul data-start="7451" data-end="7531">
+<li data-section-id="6itlso" data-start="7451" data-end="7477">
+HU-01 → CP-03 → BUG-01
+</li>
+<li data-section-id="9v63tr" data-start="7478" data-end="7504">
+HU-02 → CP-04 → BUG-02
+</li>
+<li data-section-id="1j25cnw" data-start="7505" data-end="7531">
+HU-03 → CP-07 → BUG-03
+</li>
+</ul>
+<hr data-start="7533" data-end="7536">
+<h1 data-section-id="xfv6y5" data-start="7538" data-end="7587"> Tools for Testing &amp; Code Quality (PHP Focus)</h1>
+<h3 data-section-id="mhrmdn" data-start="7589" data-end="7609"> Testing Tools</h3>
+<ul data-start="7610" data-end="7793">
+<li data-section-id="zxh3p1" data-start="7610" data-end="7658">
+<strong data-start="7612" data-end="7623">PHPUnit</strong> → Unit testing for backend logic
+</li>
+<li data-section-id="1pfrsaf" data-start="7659" data-end="7705">
+<strong data-start="7661" data-end="7676">Codeception</strong> → Functional + API testing
+</li>
+<li data-section-id="poveep" data-start="7706" data-end="7746">
+<strong data-start="7708" data-end="7730">Postman / Insomnia</strong> → API testing
+</li>
+<li data-section-id="k66cwi" data-start="7747" data-end="7793">
+<strong data-start="7749" data-end="7761">Selenium</strong> → UI automation (later stage)
+</li>
+</ul>
+<hr data-start="7795" data-end="7798">
+<h3 data-section-id="1274bxp" data-start="7800" data-end="7837"> Code Quality &amp; Static Analysis</h3>
+<ul data-start="7838" data-end="8019">
+<li data-section-id="1oibhis" data-start="7838" data-end="7889">
+<strong data-start="7840" data-end="7851">PHPStan</strong> → Static analysis (find bugs early)
+</li>
+<li data-section-id="eka3sp" data-start="7890" data-end="7928">
+<strong data-start="7892" data-end="7901">Psalm</strong> → Advanced type checking
+</li>
+<li data-section-id="a224a" data-start="7929" data-end="7979">
+<strong data-start="7931" data-end="7958">PHP_CodeSniffer (PHPCS)</strong> → Coding standards
+</li>
+<li data-section-id="9ubm1a" data-start="7980" data-end="8019">
+<strong data-start="7982" data-end="7998">PHP CS Fixer</strong> → Auto-format code
+</li>
+</ul>
+<hr data-start="8021" data-end="8024">
+<h3 data-section-id="7b1zao" data-start="8026" data-end="8054"> Security &amp; Validation</h3>
+<ul data-start="8055" data-end="8150">
+<li data-section-id="121z7w6" data-start="8055" data-end="8098">
+<strong data-start="8057" data-end="8070">OWASP ZAP</strong> → Basic security scanning
+</li>
+<li data-section-id="1d6d3ow" data-start="8099" data-end="8150">
+<strong data-start="8101" data-end="8119">Composer Audit</strong> → Dependency vulnerabilities
+</li>
+</ul>
+<hr data-start="8152" data-end="8155">
+<h3 data-section-id="1qkpqg8" data-start="8157" data-end="8175"> Dev Support</h3>
+<ul data-start="8176" data-end="8250">
+<li data-section-id="1ibw36t" data-start="8176" data-end="8202">
+<strong data-start="8178" data-end="8188">Xdebug</strong> → Debugging
+</li>
+<li data-section-id="vo1p9j" data-start="8203" data-end="8250">
+<strong data-start="8205" data-end="8215">Docker</strong> → Controlled testing environment</li></ul><!--EndFragment-->
 </body>
 </html>
 
