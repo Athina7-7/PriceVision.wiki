@@ -383,7 +383,7 @@ Insert query after calculation
 </ul>
 <hr data-start="3548" data-end="3551">
 <hr data-start="3553" data-end="3556">
-<h2 data-section-id="1v8in86" data-start="3558" data-end="3626"><span role="text"><strong data-start="3561" data-end="3626">4. User Story 4 – Authentication (NEW – Integrated from Plan)</strong></span></h2>
+<h2 data-section-id="1v8in86" data-start="3558" data-end="3626"><span role="text"><strong data-start="3561" data-end="3626">4. User Story 4 – Authentication</strong></span></h2>
 <h3 data-section-id="11073bw" data-start="3628" data-end="3655"><span role="text"><strong data-start="3632" data-end="3655">Acceptance Criteria</strong></span></h3>
 <ul data-start="3656" data-end="3761">
 <li data-section-id="1yt6mpn" data-start="3656" data-end="3708">
@@ -566,7 +566,7 @@ Return structured JSON
 </ul>
 <hr data-start="5339" data-end="5342">
 <hr data-start="5344" data-end="5347">
-<h2 data-section-id="9xnt7d" data-start="5349" data-end="5403"><span role="text"><strong data-start="5352" data-end="5403">6. User Story 6 – Navigation (NEW – Integrated)</strong></span></h2>
+<h2 data-section-id="9xnt7d" data-start="5349" data-end="5403"><span role="text"><strong data-start="5352" data-end="5403">6. User Story 6 – Navigation</strong></span></h2>
 <h3 data-section-id="11073bw" data-start="5405" data-end="5432"><span role="text"><strong data-start="5409" data-end="5432">Acceptance Criteria</strong></span></h3>
 <ul data-start="5433" data-end="5503">
 <li data-section-id="1cchhgk" data-start="5433" data-end="5478">
