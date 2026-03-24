@@ -2,15 +2,18 @@
 # Section 1. Business Description
 ## 1.1 Business Description
 
-PriceVision is a predictive software solution aimed at the real estate and construction sector, designed to improve resource estimation and price projections in projects. Its main objective is to reduce uncertainty in financial and operational planning through data-driven analysis models.
+PriceVision is a predictive software solution aimed at the real estate and construction sector, designed to improve resource estimation and cost projections in projects. Its purpose is to reduce uncertainty in financial and operational planning through data-driven analysis models.
 
-The solution allows users to input key project variables such as area, location, type of development, duration, and base costs to generate reliable projections presented through dashboards and visual reports. PriceVision can operate as a standalone module or integrate with real estate CRM platforms, strengthening strategic decision-making.
+The platform allows users to input key variables such as project area, location, type of development, duration, and base costs, generating reliable projections through dashboards and visual reports. Additionally, it can operate as a standalone module or integrate with real estate CRM systems, strengthening strategic decision-making.
 
-The business focuses on offering a specialized technological tool that optimizes planning, reduces budget deviations, and improves overall project profitability.
+Value Proposition:
+PriceVision enables more accurate predictive estimations than traditional methods, reducing budget deviations, optimizing planning processes, and facilitating real-time decision-making through clear data visualization.
 
 ## 1.2 Mission
 
 To provide companies in the real estate and construction sector with a reliable predictive tool that transforms project data into strategic decisions, reducing financial risk and improving planning efficiency.
+
+This mission is achieved through the use of predictive analytics models and interactive dashboards that allow organizations to anticipate scenarios and optimize resource management.
 
 ## 1.3 Vision
 
@@ -23,35 +26,74 @@ The construction sector faces high levels of budget deviation due to inaccurate 
 
 The growth of the Proptech sector and the digitalization of real estate processes demonstrate a clear trend toward the adoption of data-driven solutions. Companies are increasingly seeking tools that allow them to anticipate costs, evaluate scenarios, and minimize uncertainty before project execution.
 
-In this context, there is a market opportunity for solutions like PriceVision, which combine predictive analytics with clear data visualization to enhance decision-making processes.
+In this context, there is a market opportunity for solutions like PriceVision, which combine predictive analytics with clear data visualization to enhance decision-making processes.The construction sector is characterized by high levels of financial uncertainty, where projects frequently experience significant cost and schedule overruns. According to McKinsey & Company (2020), approximately 80% of construction projects worldwide exceed their budgets, highlighting deficiencies in estimation and planning processes.
+
+In Latin America, this issue is further intensified by factors such as volatility in material prices, low levels of digitalization, and a strong dependence on traditional tools such as non-integrated spreadsheets.
+
+Currently, many companies continue to rely on manual methods or fragmented systems, limiting their ability to anticipate risks and efficiently evaluate future scenarios.
+
+On the other hand, the growth of the PropTech sector and ongoing digital transformation are driving the adoption of data-driven solutions. According to Deloitte (2022), construction companies are increasing their investment in analytics and artificial intelligence technologies to improve decision-making accuracy.
+
+Key market trends:
+
+* Adoption of predictive analytics in construction
+* Integration of technologies such as BIM with data tools
+* Digitalization of financial and operational processes
+* Increasing demand for tools that reduce uncertainty
+
+In this context, there is a clear market opportunity for solutions like PriceVision, which combine predictive analytics with data visualization to optimize planning and reduce risk.
 
 ## 2.2 Market Segmentation
 
-* PriceVision targets the following segments:
+PriceVision targets a B2B market within the construction and real estate sector, segmented as follows:
+
+By company type:
 * Medium and large construction companies
 * Real estate developers
 * Companies managing multiple projects simultaneously
-* Organizations undergoing digital transformation
 
-Geographically, the initial target market is Latin America, where digital transformation in the construction sector still presents significant growth opportunities.
+By level of digitalization:
+* Companies undergoing digital transformation
+* Companies relying on traditional tools (e.g., Excel, non-integrated systems)
+
+By project type:
+* Residential projects
+* Commercial projects
+* Infrastructure projects
+By geography:
+* Initial focus on Latin America, where there is strong growth potential in construction sector digitalization
 
 ## 2.3 Target Customers
 
-The primary target customers include:
+The primary target customers for PriceVision include:
+
 * Project managers
-* Financial directors
+* Chief Financial Officers (CFOs)
 * CEOs of construction companies
 * Cost analysts
 
-***
+These profiles face several challenges in project management:
 
-These customers face challenges such as:
 * Inaccurate cost estimations
 * Unexpected budget overruns
-* Lack of specialized predictive tools
-* Difficulty visualizing future financial scenarios
+* Difficulty anticipating financial scenarios
+* Lack of specialized tools
+* Limited real-time data visibility
+Customer Insights (Behavior and Needs)
+* Project managers often prioritize speed over accuracy in estimations, leading to cumulative errors.
+* There is a high dependence on tools like Excel, limiting data integration.
+* Decision-makers show strong aversion to financial risk but lack reliable predictive tools.
+* Many companies exhibit resistance to technological change, despite recognizing the need for digital transformation.
+* How PriceVision Addresses These Needs
 
-PriceVision addresses these needs by providing clear forecasts, understandable visualizations, and strategic reports that support planning and reduce financial risk.
+PriceVision addresses these challenges through:
+
+* Data-driven predictive projections
+* Clear visualization of financial scenarios
+* Integration with existing systems
+* Reduction of uncertainty in planning
+
+This enables companies to improve profitability, optimize resources, and make strategic decisions with greater confidence.
 
 <html>
 <body>
