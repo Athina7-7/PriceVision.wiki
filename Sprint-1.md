@@ -61,7 +61,7 @@ By project type:
 * Commercial projects
 * Infrastructure projects
 By geography:
-* Initial focus on Latin America, where there is strong growth potential in construction sector digitalization
+* Initial focus on Colombia, where there is strong growth potential in construction sector digitalization
 
 ## 2.3 Target Customers
 
