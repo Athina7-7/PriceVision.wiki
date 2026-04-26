@@ -117,7 +117,7 @@ Measurable criteria:
 - Visual satisfaction level: ≥ 4/5
 - % of users reporting distraction: ≤ 10%
 
-Task 4: Correct errors in data
+## Task 4: Correct errors in data
 
 ### 9. Help users recognize, diagnose, and recover from errors
 Hypothesis:
@@ -132,15 +132,12 @@ Measurable criteria:
 - Time to fix it: ≤ 30 seconds
 - % of success without help: ≥ 85%
 
-
-
 ### 4. Consistency and standards
 Hypothesis:
 Interface elements maintain consistent patterns that allow users to correct errors without confusion.
 Research questions:
 - Does the user easily recognize where to fix the error?
 - Do elements behave consistently across the platform?
-
 
 Measurable criteria:
 - Number of errors due to confusion: ≤ 2
