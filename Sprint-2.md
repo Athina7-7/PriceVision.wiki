@@ -1,4 +1,4 @@
-1. caso de negocio 
+# 1. caso de negocio 
 
 #  2. Usability Testing Protocol.
 
@@ -162,8 +162,8 @@ Measurable criteria:
 The tests will be planned in this phase and executed during Sprint 3, using representative users (project managers, analysts, and financial profiles), with the objective of validating system usability and optimizing the user experience.
 
 
-3. pruebas automaticas
+# 3. pruebas automaticas
  
-4. evidencia
+# 4. evidencia
 
 
