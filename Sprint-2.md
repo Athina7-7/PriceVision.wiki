@@ -2,3 +2,5 @@
 
 2. protocolo de Usuabilidad
 
+3. pruebas automaticas
+
