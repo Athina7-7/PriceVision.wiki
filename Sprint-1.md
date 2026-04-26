@@ -21,27 +21,33 @@ To become a leading predictive analytics solution for real estate projects in La
 
 # Section 2. Market Analysis
 ## 2.1 Market Research
-
 The construction sector faces high levels of budget deviation due to inaccurate estimations, fluctuations in material prices, and the lack of specialized predictive tools. Many companies still rely on manual spreadsheets or non-integrated systems, increasing financial risk.
 
-The growth of the Proptech sector and the digitalization of real estate processes demonstrate a clear trend toward the adoption of data-driven solutions. Companies are increasingly seeking tools that allow them to anticipate costs, evaluate scenarios, and minimize uncertainty before project execution.
+The construction sector is characterized by high levels of financial uncertainty, where projects frequently experience significant cost and schedule overruns. According to McKinsey & Company (2020), approximately 80% of construction projects worldwide exceed their budgets, while nearly 98% of megaprojects experience cost overruns or delays, with average increases of up to 80% above initial estimates. These figures highlight major deficiencies in estimation and planning processes.
 
-In this context, there is a market opportunity for solutions like PriceVision, which combine predictive analytics with clear data visualization to enhance decision-making processes.The construction sector is characterized by high levels of financial uncertainty, where projects frequently experience significant cost and schedule overruns. According to McKinsey & Company (2020), approximately 80% of construction projects worldwide exceed their budgets, highlighting deficiencies in estimation and planning processes.
+Additionally, only around 20% of projects are completed on time and within budget, reinforcing the structural inefficiencies present across the industry.
 
-In Latin America, this issue is further intensified by factors such as volatility in material prices, low levels of digitalization, and a strong dependence on traditional tools such as non-integrated spreadsheets.
+In Latin America, this issue is further intensified by factors such as volatility in material prices, low levels of digitalization, and a strong dependence on traditional tools such as non-integrated spreadsheets. Reports from Deloitte indicate that material costs have increased between 25% and 30% in recent years, driven by supply chain disruptions and economic volatility. Furthermore, labor shortages could generate productivity losses of up to $124 billion globally, adding further pressure on project performance.
 
 Currently, many companies continue to rely on manual methods or fragmented systems, limiting their ability to anticipate risks and efficiently evaluate future scenarios.
 
-On the other hand, the growth of the PropTech sector and ongoing digital transformation are driving the adoption of data-driven solutions. According to Deloitte (2022), construction companies are increasing their investment in analytics and artificial intelligence technologies to improve decision-making accuracy.
+On the other hand, the growth of the PropTech sector and ongoing digital transformation are driving the adoption of data-driven solutions. According to Deloitte (2022), construction companies are significantly increasing their investment in analytics and artificial intelligence technologies to improve decision-making accuracy.
 
 Key market trends:
+- Adoption of predictive analytics in construction:
+Driven by the fact that up to 80% of projects exceed budgets, companies are adopting predictive models to improve estimation accuracy and reduce financial risk.
+- Integration of technologies such as BIM with data tools:
+Organizations are combining traditional construction technologies with advanced analytics to enhance planning and monitoring capabilities.
+- Digitalization of financial and operational processes:
+The reliance on manual tools is decreasing as firms transition toward integrated platforms that enable real-time data analysis.
+- Increasing demand for tools that reduce uncertainty:
+Given that only 20% of projects meet time and cost expectations, there is a growing need for solutions that support scenario simulation and forecasting.
+- Focus on cost control and efficiency:
+Rising material costs (25%–30% increase) and labor constraints are pushing companies to optimize resource allocation through data-driven technologies.
 
-* Adoption of predictive analytics in construction
-* Integration of technologies such as BIM with data tools
-* Digitalization of financial and operational processes
-* Increasing demand for tools that reduce uncertainty
+Strategic implication
 
-In this context, there is a clear market opportunity for solutions like PriceVision, which combine predictive analytics with data visualization to optimize planning and reduce risk.
+In this context, the combination of high financial risk, persistent inefficiencies, and accelerated digital transformation creates a clear market opportunity for solutions like PriceVision. By leveraging predictive analytics and data visualization, PriceVision directly addresses the industry's need to improve estimation accuracy, reduce budget deviations, and enable more informed, real-time decision-making.
 
 ## 2.2 Market Segmentation
 
