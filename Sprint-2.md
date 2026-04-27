@@ -334,6 +334,49 @@ The tests will be planned in this phase and executed during Sprint 3, using repr
 
 # 3. pruebas automaticas
  
+
+El sistema implementa una estrategia de pruebas automáticas orientada a garantizar la calidad, estabilidad y correcto funcionamiento de los endpoints de la API. Estas pruebas validan tanto el flujo principal (*happy path*) como escenarios alternativos y casos de error.
+
+## Tabla de Pruebas
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Creación de proyectos (`POST /api/projects`) | Escenarios (E2E) | Permite validar el flujo completo de creación de un proyecto, incluyendo validaciones de entrada y respuesta final del sistema. |
+| Creación de proyectos con datos inválidos | Escenarios (E2E) | Verifica que el sistema maneje correctamente errores y devuelva `BadRequest` con mensajes adecuados. |
+| Listado de proyectos (`GET /api/projects`) | Integración | Evalúa la correcta interacción entre el endpoint y la capa de persistencia (repositorio). |
+| Creación de predicciones (`POST /api/predictions`) | Integración | Valida la comunicación entre el servicio predictivo y el repositorio, asegurando que los datos se procesen y almacenen correctamente. |
+| Creación de predicciones con datos inválidos | Escenarios | Garantiza que el sistema controle entradas incorrectas y no genere errores internos (`500`). |
+| Obtención de predicción por ID (`GET /api/predictions/{id}`) | Integración | Permite validar la recuperación de datos desde la base de datos. |
+| Consulta de predicción inexistente | Escenarios | Verifica que el sistema responda correctamente con `404 NotFound` cuando el recurso no existe. |
+| Listado de predicciones (`GET /api/predictions`) | Integración | Asegura que el endpoint devuelva una colección válida, incluso si está vacía. |
+| Entrenamiento del modelo (`POST /api/predictions/train`) | Integración | Comprueba la ejecución del servicio de entrenamiento y su respuesta. |
+| Endpoint de salud (`GET /api/health`) | Unitaria | Verifica el correcto funcionamiento básico de la API (disponibilidad del servicio). |
+
+## Cobertura de Pruebas
+
+Cada funcionalidad crítica está cubierta por al menos:
+
+- Una prueba de flujo principal (happy path)
+- Una prueba de flujo alternativo o de error
+
+Esto asegura el cumplimiento del requisito de cobertura definido en la especificación.
+
+## Consideraciones Técnicas
+
+- Las pruebas validan:
+  - Códigos de estado HTTP (`200`, `400`, `404`)
+  - Estructura de las respuestas
+  - Mensajes exactos de error
+- Se evita la generación de errores internos (`500`) mediante validaciones previas
+- Se utiliza un enfoque basado en contratos, donde la API debe responder exactamente como lo esperan las pruebas
+
+## Proceso de Validación
+
+El proceso seguido fue iterativo:
+
+1. Ejecutar pruebas con:
+   ```bash
+   dotnet test
 # 4. evidencia
 
 
