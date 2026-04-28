@@ -170,167 +170,307 @@ Después de identificar y analizar los riesgos asociados al proyecto, se plantea
 | **R11** | Dependencia de herramientas de terceros | Bajo | Transferir | Usar planes gratuitos o académicos siempre que sea posible, mantener inventario de alternativas (GitLab, Contabo) y aislar la lógica de negocio de los SDK de terceros. |
 | **R12** | Incumplimiento de la Ley de protección de datos | Moderado | Mitigar | Publicar una política de tratamiento de datos acorde con la Ley 1581 de 2012, registrar la base ante la SIC si corresponde y obtener consentimiento explícito del usuario al crear un proyecto. |
 
-#  2. Usability Testing Protocol.
+# Protocolo de Pruebas de Usabilidad
 
-##  Task 1: Enter project data.
-###  1. Visibility of system status.
+ ## Tarea 1: Ingresar datos del proyecto
 
-Hypothesis:
-When the user enters project data, the system will provide immediate feedback (messages, loaders, confirmations), allowing them to understand at all times whether the action was processed correctly, reducing uncertainty during interaction.
+###  Heurística 1: Visibilidad del estado del sistema
 
-Research questions:
+ Hipótesis
 
-- Does the user perceive when the system is processing information?
-- Does the user know when the data entry action is completed?
+Si el sistema muestra indicadores de estado (loader, mensaje de éxito/error) inmediatamente después de una acción, entonces los usuarios reconocerán correctamente el estado del sistema sin repetir acciones.
 
-Measurable criteria:
+ Preguntas
+- ¿El usuario identifica cuando el sistema procesa información?
+- ¿El usuario reconoce cuándo la acción ha finalizado correctamente?
 
-- Time to recognize system status: ≤ 3 seconds
-- % of users who correctly identify the status: ≥ 90%
-- Number of times the user repeats the action due to uncertainty: ≤ 1
+**Criterios medibles**
 
-### 2. Match between system and the real world
+- **Tiempo de reconocimiento del estado:** Tiempo que tarda el usuario en reconocer el estado, cronometrado desde que hace clic en “guardar” hasta que lo identifica, durante el registro de datos, con un valor aceptable de ≤ 3 segundos.
 
-Hypothesis:
-The use of terms such as “area”, “costs”, and “location” will allow users to easily understand the form without prior training.
+- **Reconocimiento correcto del estado:** Identificación correcta del estado del sistema, observando si el usuario distingue si está cargando o finalizó, después de ejecutar la acción, con un valor aceptable de ≥ 90% de usuarios.
 
-Research questions:
+### Heurística 2: Correspondencia con el mundo real
 
-- Does the user understand each field in the form without help?
-- Do the terms match their work experience?
+ Hipótesis
 
-Measurable criteria:
+Si los términos del formulario coinciden con el lenguaje del usuario (ej. área, costo, ubicación), entonces los usuarios completarán el formulario sin asistencia.
 
-- % of users who complete the form without help: ≥ 85%
-- Number of questions per user: ≤ 2
-- Clarity level (1–5): ≥ 4
+ Preguntas
+- ¿El usuario entiende los campos sin ayuda?
+- ¿Los términos coinciden con su experiencia?
 
-###  5. Error prevention
+**Criterios medibles**
 
-Hypothesis:
-The system will prevent errors through automatic validations in the fields (e.g., formats, required data), reducing incorrect data entry.
+- **Comprensión de campos:** Número de campos completados correctamente sin ayuda, durante el llenado del formulario, con un valor aceptable de ≥ 85% de usuarios.
 
-Research questions:
+- **Número de dudas:** Conteo de preguntas realizadas por el usuario durante la tarea, con un valor aceptable de ≤ 2 dudas.
 
-- Does the system prevent users from entering invalid data?
-- Do preventive messages appear before the error occurs?
+## Caso de Prueba: TC-01
 
-Measurable criteria:
+**Heurísticas evaluadas:**
 
-- % of errors prevented: ≥ 80%
-- Number of critical errors: ≤ 1 per user
-- Task success rate: ≥ 90%
+- Visibilidad del sistema
+- Correspondencia con el mundo real
 
-## Task 2: Generate cost projection
-### 3. User control and freedom
+** Objetivo**
 
-Hypothesis:
-Users will be able to modify data or cancel the projection generation without losing control of the process, facilitating error correction.
+Evaluar si el usuario comprende el formulario y recibe feedback adecuado al ingresar datos.
 
-Research questions:
+ **Pasos:**
+- El usuario accede al formulario
+- Ingresa datos del proyecto
+- Guarda la información
 
-- Can the user easily edit the data?
-- Can they cancel or restart the process?
+** Resultado esperado**
 
-Measurable criteria:
-
-- Time to correct data: ≤ 30 seconds
-- % of users who correct without help: ≥ 85%
-- Number of attempts: ≤ 2
-
-### 7. Flexibility and efficiency of use
-
-Hypothesis:
-The system will allow users to generate projections quickly through a simple and direct interaction.
-
-Research questions:
-
-- Can the user generate the projection quickly?
-- Does the flow include unnecessary steps?
-
-Measurable criteria:
-
-- Time to generate projection: ≤ 2 minutes
-- Number of steps: ≤ 4
-- Efficiency level (1–5): ≥ 4
-
-## Task 3: Analyze results dashboard
-### 6. Recognition rather than recall
-
-Hypothesis:
-The visual elements of the dashboard will allow users to interpret results without needing to remember prior instructions.
-
-Research questions:
-
-- Does the user easily identify charts and indicators?
-- Do they understand which information is relevant?
-
-Measurable criteria:
-
-- Time to interpret results: ≤ 15 seconds
-- % of users who correctly interpret: ≥ 85%
-- Number of questions: ≤ 2
-
-### 8. Aesthetic and minimalist design
-
-Hypothesis:
-The clean design of the dashboard will facilitate information reading and reduce cognitive overload.
-
-Research questions:
-
-- Does the user perceive the design as clear?
-- Can they easily find key information?
-
-Measurable criteria:
-
-- Time to locate key information: ≤ 8 seconds
-- Visual satisfaction level: ≥ 4/5
-- % of users reporting distraction: ≤ 10%
-
-## Task 4: Correct errors in data
-
-### 9. Help users recognize, diagnose, and recover from errors
-Hypothesis:
-Error messages will be clear and allow users to quickly identify the problem and solve it without assistance. 
-
-Research questions:
-- Does the user understand the error shown?
-- Can they fix it easily?
-
-Measurable criteria:
-- Time to understand the error: ≤ 5 seconds
-- Time to fix it: ≤ 30 seconds
-- % of success without help: ≥ 85%
-
-### 4. Consistency and standards
-Hypothesis:
-Interface elements maintain consistent patterns that allow users to correct errors without confusion.
-Research questions:
-- Does the user easily recognize where to fix the error?
-- Do elements behave consistently across the platform?
-
-Measurable criteria:
-- Number of errors due to confusion: ≤ 2
-- Correction time: ≤ 30 seconds
-- Ease level (1–5): ≥ 4
-
-## Task 5: Access help or support
-
-###  10. Help and documentation
-Hypothesis:
-The system will provide quick access to contextual help that allows users to resolve doubts without leaving the task.
-Research questions:
-- Can the user easily find help?
-- Does the help resolve their issue?
-
-Measurable criteria:
-- Time to find help: ≤ 10 seconds
-- % of issues resolved: ≥ 80%
-- Usefulness level: ≥ 4/5
+- Comprende los campos sin ayuda
+- Reconoce el estado del sistema sin confusion
+- Norepite acciones 
 
 
-The tests will be planned in this phase and executed during Sprint 3, using representative users (project managers, analysts, and financial profiles), with the objective of validating system usability and optimizing the user experience.
 
+**Historias relacionadas**
+- Historia 1 – Registro de datos básicos del proyecto
+- Historia 2 – Validación avanzada de datos
+
+### Heurística 5: Prevención de errores
+
+** Hipótesis**
+
+Si el sistema valida los datos en tiempo real, entonces reducirá errores de entrada antes del envío.
+
+** Preguntas**
+- ¿Se previenen errores antes de ocurrir?
+- ¿Se muestran mensajes claros?
+
+**Criterios medibles**
+
+- **Errores prevenidos:** Número de errores bloqueados antes del envío, durante el ingreso de datos incorrectos, con un valor aceptable de ≥ 80%.
+
+- **Errores críticos:** Conteo de errores que permiten avanzar incorrectamente durante la tarea, con un valor aceptable de ≤ 1.
+
+## Caso de Prueba: TC-02
+
+**Heurística evaluada:**
+
+- Prevención de errores
+
+ **Objetivo**
+
+Evaluar si el sistema evita errores en el ingreso de datos.
+
+**Pasos**
+- Usuario ingresa datos incorrectos
+- Intenta guardar
+
+**  Resultado esperado**
+- El sistema bloquea errores
+- Muestra mensajes claros
+
+**Historias relacionadas**
+- Historia 2 – Validación avanzada de datos
+
+ ## Tarea 2: Generar proyección de costos
+
+###  Heurística 3: Control y libertad del usuario
+
+ **Hipótesis**
+Si el sistema permite editar o cancelar fácilmente, entonces el usuario corregirá errores sin perder el flujo.
+
+ **Preguntas:**
+- ¿el usuario Puede editar fácilmente?
+- ¿Puede cancelar o reiniciar?
+
+**Criterios medibles**
+
+- **Tiempo de corrección:** Tiempo que tarda el usuario en corregir un error, cronometrado desde que lo detecta hasta que lo corrige, durante la edición, con un valor aceptable de ≤ 30 segundos.
+
+- **Corrección sin ayuda:** Usuarios que corrigen errores sin intervención externa durante la tarea, con un valor aceptable de ≥ 85%.
+
+### Heurística 7: Flexibilidad y eficiencia
+** Hipótesis:**
+
+Si el flujo es simple, el usuario generará la proyección rápidamente.
+
+** Preguntas**
+- ¿El usuario genera la proyección rápidamente?
+- ¿Hay pasos innecesarios?
+
+**Criterios medibles**
+
+- **Tiempo total:** Tiempo desde el inicio hasta la generación, cronometrado durante la ejecución, con un valor aceptable de ≤ 2 minutos.
+
+- **Número de pasos:** Conteo de interacciones necesarias durante la tarea, con un valor aceptable de ≤ 4 pasos.
+
+### Caso de Prueba: TC-03
+
+**Heurísticas evaluadas:**
+
+- Control del usuario
+- Eficiencia
+
+ **Objetivo**
+
+Evaluar rapidez y control en la generación de proyecciones.
+
+** Pasos**
+- Usuario genera una proyección
+- Modifica datos
+- Vuelve a ejecutar
+
+ **Resultado esperado**
+- Puede editar sin problemas
+- Flujo rápido y claro
+
+**Historias relacionadas**
+- Historia 3 – Predicción de recursos
+- Historia 11 – Escenarios comparativos
+
+##  TAREA 3: Analizar dashboard de resultados
+ Heurística: Reconocimiento antes que recuerdo
+ Hipótesis
+
+Si el dashboard presenta elementos visuales claros (gráficos, indicadores), entonces los usuarios interpretarán correctamente los resultados sin necesidad de recordar instrucciones previas.
+
+**Preguntas**
+- ¿El usuario identifica correctamente gráficos e indicadores?
+- ¿Puede explicar la información relevante sin ayuda?
+
+**Criterios medibles**
+
+- **Tiempo de interpretación:** Tiempo desde que el usuario visualiza el dashboard hasta que explica los resultados, cronometrado al acceder al dashboard, con un valor aceptable de ≤ 15 segundos.
+
+- **Interpretación correcta:** Porcentaje de usuarios que explican correctamente los resultados después de observar el dashboard, con un valor aceptable de ≥ 85%.
+
+### Heurística: Diseño estético y minimalista
+
+**Hipótesis**
+
+Si el diseño del dashboard es limpio y organizado, entonces los usuarios encontrarán información clave rápidamente sin distracciones.
+
+ Preguntas
+- ¿El usuario encuentra información clave rápidamente?
+- ¿Percibe el diseño como claro?
+**Criterios medibles**
+
+- **Tiempo de búsqueda de información:** Tiempo desde que se solicita un dato hasta que el usuario lo encuentra, cronometrado durante la exploración del dashboard, con un valor aceptable de ≤ 8 segundos.
+
+- **Percepción de claridad:** Calificación de la claridad en escala Likert (1–5) al finalizar la tarea, con un valor aceptable de ≥ 4.
+
+### Caso de prueba: TC-04
+
+**Heurísticas: Reconocimiento + Diseño**
+
+** Objetivo**
+
+Evaluar interpretación y claridad visual
+
+** Pasos**
+- Ver dashboard
+- Explicar resultados
+- Buscar dato clave
+
+ **Resultado esperado**
+- Interpreta sin ayuda
+- Encuentra información rápido
+
+**Historias**
+- Historia 5 – Dashboard
+- Historia 8 – Desviaciones
+- Historia 20 – Reporte ejecutivo
+
+## TAREA 4: Corregir errores
+ **Heurística:** Reconocer, diagnosticar y recuperar errores
+
+ **Hipótesis**
+
+Si los mensajes de error describen claramente el problema y la acción a seguir, entonces los usuarios identificarán y corregirán errores sin asistencia
+
+**Preguntas**
+- ¿El usuario entiende el mensaje de error sin ayuda?
+- ¿Puede identificar qué debe corregir?
+
+**Criterios medibles**
+
+- **Tiempo de comprensión:** Tiempo hasta que el usuario explica el error al aparecer el mensaje, con un valor aceptable de ≤ 5 segundos.
+
+- **Identificación correcta del error:** Porcentaje de usuarios que describen correctamente qué campo o dato está mal después de leer el mensaje, con un valor aceptable de ≥ 85%.
+
+### Heurística: Consistencia y estándares
+**Hipótesis**
+
+Si los elementos de la interfaz mantienen comportamientos consistentes, entonces los usuarios corregirán errores sin generar confusión adicional.
+
+ **Preguntas**
+- ¿El usuario reconoce fácilmente dónde corregir el error?
+- ¿Los elementos se comportan igual en diferentes pantallas?
+
+**Criterios medibles**
+
+- **Errores por confusión:** Conteo de errores adicionales causados por mala interpretación durante la corrección, con un valor aceptable de ≤ 2.
+
+- **Tiempo de corrección:** Tiempo desde que el usuario identifica el error hasta que lo corrige, cronometrado durante la tarea, con un valor aceptable de ≤ 30 segundos.
+
+## Caso de prueba: TC-05
+
+**Heurísticas:** Error + Consistencia
+
+ **Objetivo**
+
+Evaluar comprensión y corrección de errores
+
+ **Pasos**
+- Ingresar dato incorrecto
+- Observar mensaje
+- Corregir el error
+
+ **Resultado esperado**
+- El usuario entiende el error
+- Lo corrige sin dificultad ni confusión
+
+ **Historias**
+- Historia 2 – Validación de datos
+- Historia 14 – Variables influyentes
+
+## TAREA 5: Acceder a ayuda o soporte
+
+**Heurística**: Ayuda y documentación
+
+ **Hipótesis**
+
+Si la ayuda está disponible en el contexto de la tarea y explica claramente cómo resolver el problema, entonces los usuarios podrán resolver sus dudas sin abandonar el flujo.
+
+**Preguntas**
+- ¿El usuario encuentra la ayuda desde la interfaz donde tiene la duda?
+- ¿La información proporcionada le permite resolver el problema?
+
+**Criterios medibles**
+
+- **Tiempo de acceso a la ayuda:** Tiempo desde que el usuario verbaliza la duda hasta que abre la sección de ayuda, cronometrado durante la ejecución de una tarea con duda, con un valor aceptable de ≤ 10 segundos.
+
+- **Resolución de la duda:** Porcentaje de usuarios que resuelven el problema utilizando únicamente la ayuda del sistema después de consultarla, con un valor aceptable de ≥ 80%.
+
+## Caso de prueba: TC-06
+
+**Heurística: Ayuda**
+
+ **Objetivo**
+
+Evaluar acceso y efectividad de la ayuda
+
+ **Pasos**
+- Usuario presenta una duda
+- Busca la ayuda
+- Aplica la solución
+
+ **Resultado esperado**
+- Encuentra la ayuda rápidamente
+- Resuelve la duda sin apoyo externo
+
+ **Historias**
+- Historia 1 – Registro
+- Historia 5 – Dashboard
 
 # 3. pruebas automaticas
  
