@@ -1,13 +1,13 @@
-# PriceVision — User Manual Summary
+## PriceVision — User Manual Summary
 
-## Overview
+### Overview
 PriceVision is a web application designed to manage construction projects using Machine Learning and financial analysis tools. The platform allows users to register projects, generate resource predictions, calculate financial forecasts, and analyze project performance through EVM indicators.
 
 ---
 
-# Main Features
+### Main Features
 
-## 1. Project Registration
+### 1. Project Registration
 Users can register construction projects by entering:
 
 - Project name
@@ -21,7 +21,7 @@ The system validates the information and stores it in a SQLite database.
 
 ---
 
-## 2. Resource Prediction
+### 2. Resource Prediction
 The application uses ML.NET models to estimate:
 
 - Required materials
@@ -31,7 +31,7 @@ Predictions can be generated individually or together depending on project requi
 
 ---
 
-## 3. Financial Forecast
+### 3. Financial Forecast
 The platform generates financial estimations based on:
 
 - Historical project data
@@ -47,7 +47,7 @@ The system displays:
 
 ---
 
-## 4. EVM Calculation
+### 4. EVM Calculation
 PriceVision calculates Earned Value Management indicators, including:
 
 - PV (Planned Value)
@@ -60,7 +60,7 @@ These indicators help evaluate project performance and schedule efficiency.
 
 ---
 
-## 5. History and Recent Records
+### 5. History and Recent Records
 The application stores and displays:
 
 - Registered projects
@@ -72,19 +72,19 @@ Users can review historical and recent project activity.
 
 ---
 
-# Technologies Used
+### Technologies Used
 
 ## Backend
 - .NET 10
 - ML.NET
 - SQLite
 
-## Frontend
+### Frontend
 - Angular 17
 
 ---
 
-# Application Workflow
+### Application Workflow
 
 1. Register a project  
 2. Generate resource predictions  
@@ -94,7 +94,7 @@ Users can review historical and recent project activity.
 
 ---
 
-# Automated Testing
+### Automated Testing
 The project includes 22 automated integration tests that validate:
 
 - API endpoints
@@ -106,5 +106,5 @@ All tests pass successfully, ensuring system stability and reliability.
 
 ---
 
-# Purpose of the Manual
+### Purpose of the Manual
 This manual was created to help end users understand how to use the platform through clear explanations, examples, and visual guidance.
