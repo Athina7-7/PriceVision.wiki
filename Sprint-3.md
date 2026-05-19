@@ -1,4 +1,24 @@
-caso de negocio?
+## 1. Project Viability
+
+### Analysis
+
+The analysis conducted demonstrates that the project is technically, operationally, and economically viable within the scope defined for the MVP of PriceVision in collaboration with SICO 360. From a technical perspective, the system can be developed using accessible technologies and academic resources such as Azure for Students, GitHub Student Developer Pack, SQL Server Developer Edition, and modern web development frameworks. In addition, the proposed architecture is modular and scalable, which facilitates future integration with the SICO 360 ecosystem and allows predictive functionalities, EVM metrics, and reporting modules to evolve progressively.
+
+Operationally, the project is feasible because the development team has clearly defined roles and responsibilities through Scrum practices and the RACI matrix. Risk management strategies were also established to address technical, organizational, and legal challenges during development and deployment. The planned usability testing with Project Managers and CFOs supports the validation of the interface and the usefulness of the predictions, reducing the risk of low adoption.
+
+From an economic perspective, the project shows favorable feasibility conditions. Although the estimated market development cost is COP $17,970,000, the actual cash outflow during the academic stage is only COP $490,000 due to the use of free academic licenses and student contribution as workforce. Likewise, the operating budget indicates that the platform could sustain its monthly fixed costs with approximately 9 active clients, considering a contribution margin of COP $210,000 per client. This demonstrates that the proposed SaaS business model has the potential to become financially sustainable if the pilot validation is successful.
+
+Additionally, the identified risks have mitigation strategies aligned with their probability and impact. High-priority risks such as data leakage, prediction quality, and user adoption are addressed through security mechanisms, model validation processes, and usability testing, which strengthens the overall viability of the project.
+
+---
+
+### Conclusion
+
+Based on the performed analysis, the PriceVision project is considered viable for development and future commercialization. The project presents technical feasibility through the use of scalable technologies and modular architecture, operational feasibility through defined agile processes and risk management practices, and economic feasibility through a sustainable cost structure and a realistic break-even point.
+
+The cost-benefit analysis supports the continuation of the project because the initial investment required during the academic stage is low, while the potential value generated for construction and real estate companies is significant. By reducing uncertainty in cost estimation and improving project planning through predictive analytics, PriceVision can provide measurable benefits to stakeholders such as Project Managers, CFOs, and construction companies.
+
+Finally, the project aligns with the needs identified in the construction sector, where budget overruns and planning inefficiencies are common problems. Therefore, the proposed solution has strong potential for adoption and future growth, especially if the MVP validation with SICO 360 confirms the usefulness, usability, and reliability of the platform.
 
 
 
